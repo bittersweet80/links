@@ -30,3 +30,6 @@ Registro cronologico completo delle release, dell'evoluzione progettuale e di tu
 
 ## [v9.0] — 03/12/2026, 02:37 · Release Maggiore
 - Upload nuova versione (index.html) · Conservati 2 spazi e 72 link
+
+## [v10.0] — 03/12/2026, 02:47 · Release Maggiore
+- Upload nuova versione (index.html) · Conservati 2 spazi e 72 link
