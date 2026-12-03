@@ -18,3 +18,6 @@ Registro cronologico completo delle release, dell'evoluzione progettuale e di tu
 
 ## [v5.0] — 03/12/2026, 01:41 · Release Maggiore
 - Upload nuova versione (index.html) · Conservati 2 spazi e 72 link
+
+## [v6.0] — 03/12/2026, 01:55 · Release Maggiore
+- Upload nuova versione (index.html) · Conservati 2 spazi e 72 link
