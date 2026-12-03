@@ -1,7 +1,7 @@
 # Raccolta Link
 
-> **Versione attiva:** `v11.0` · **Ultimo aggiornamento:** 03/12/2026, 03:15  
-> **Catalogo attuale:** 2 spazi · 72 collegamenti organizzati
+> **Versione attiva:** `v12.1` · **Ultimo aggiornamento:** 03/12/2026, 03:17  
+> **Catalogo attuale:** 2 spazi · 99 collegamenti organizzati
 
 **Raccolta Link** è una dashboard personale ultra-leggera, veloce e completamente autonoma (*single-file* HTML + Tailwind CSS + Vanilla JavaScript) progettata per raccogliere, organizzare e avviare istantaneamente tutti i propri collegamenti web su desktop e smartphone.
 
@@ -10,7 +10,7 @@
 ## Funzionalità principali
 
 1. **Quick Launcher trasversale da tastiera**
-   - Inizia a digitare ovunque nella pagina (o premi **Quick Launcher**) per filtrare istantaneamente tra **tutti gli spazi**.
+   - Inizia a digitare ovunque nella pagina (oppure premi **Quick Launcher**) per filtrare istantaneamente tra **tutti gli spazi**.
    - Priorità intelligente: **Monogramma esatto** (2 lettere) → **Prefisso** → **Nome** → **URL** → **Tag**, dando sempre precedenza allo **spazio attivo** e ai preferiti fissati (`★`).
    - Navigazione completa da tastiera (`↑`, `↓`, `Invio ↵`, `Esc`).
 
@@ -49,4 +49,4 @@
 
 ---
 
-*File generato e mantenuto automaticamente da **Raccolta Link** (v11.0).*
+*File generato e mantenuto automaticamente da **Raccolta Link** (v12.1).*
