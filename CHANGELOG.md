@@ -15,3 +15,6 @@ Registro cronologico completo delle release, dell'evoluzione progettuale e di tu
 
 ## [v4.0] — 03/12/2026, 01:20 · Release Maggiore
 - Sincronizzazione manuale (2 spazi · 72 link)
+
+## [v5.0] — 03/12/2026, 01:41 · Release Maggiore
+- Upload nuova versione (index.html) · Conservati 2 spazi e 72 link
