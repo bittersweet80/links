@@ -45,3 +45,6 @@ Registro cronologico completo delle release, dell'evoluzione progettuale e di tu
 
 ## [v13.0] — 03/12/2026, 03:22 · Release Maggiore
 - Upload nuova versione (index.html) · Conservati 2 spazi e 99 link
+
+## [v13.1] — 03/12/2026, 03:23 · Update Minore
+- Ripristino catalogo completo (12 categorie · 120 link) (2 spazi · 156 link)
