@@ -36,3 +36,6 @@ Registro cronologico completo delle release, dell'evoluzione progettuale e di tu
 
 ## [v10.1] — 03/12/2026, 02:56 · Update Minore
 - Ripristino predefiniti (2 spazi · 72 link)
+
+## [v11.0] — 03/12/2026, 03:15 · Release Maggiore
+- Upload nuova versione (index.html) · Conservati 2 spazi e 72 link
