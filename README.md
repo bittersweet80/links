@@ -1,6 +1,6 @@
 # Raccolta Link
 
-> **Versione attiva:** `v10.0` · **Ultimo aggiornamento:** 03/12/2026, 02:47  
+> **Versione attiva:** `v10.1` · **Ultimo aggiornamento:** 03/12/2026, 02:56  
 > **Catalogo attuale:** 2 spazi · 72 collegamenti organizzati
 
 **Raccolta Link** è una dashboard personale ultra-leggera, veloce e completamente autonoma (*single-file* HTML + Tailwind CSS + Vanilla JavaScript) progettata per raccogliere, organizzare e avviare istantaneamente tutti i propri collegamenti web su desktop e smartphone.
@@ -24,7 +24,7 @@
    - **5 temi visivi** (*Scuro Notte*, *Nero OLED*, *Nordico*, *Carta Chiara*, *Seppia Caldo*).
 
 4. **Griglia multi-riga con larghezza fissa configurabile**
-   - Schede a **larghezza fissa** (predefinita `340px`, regolabile da `240px` a `560px` o in modalità *Fluida*) con calcolo automatico dei margini laterali simmetrici da `2` a `8` colonne.
+   - Schede a **larghezza fissa** (predefinita `320px`, regolabile da `240px` a `560px` o in modalità *Fluida*) con calcolo automatico dei margini laterali simmetrici da `2` a `8` colonne.
 
 5. **Azioni rapide sui link e sulle categorie**
    - **Copia rapida URL (`⧉`)** al passaggio del mouse senza aprire il sito.
@@ -49,4 +49,4 @@
 
 ---
 
-*File generato e mantenuto automaticamente da **Raccolta Link** (v10.0).*
+*File generato e mantenuto automaticamente da **Raccolta Link** (v10.1).*
