@@ -1,6 +1,6 @@
 # Raccolta Link
 
-> **Versione attiva:** `v8.0` · **Ultimo aggiornamento:** 03/12/2026, 02:28  
+> **Versione attiva:** `v9.0` · **Ultimo aggiornamento:** 03/12/2026, 02:37  
 > **Catalogo attuale:** 2 spazi · 72 collegamenti organizzati
 
 **Raccolta Link** è una dashboard personale ultra-leggera, veloce e completamente autonoma (*single-file* HTML + Tailwind CSS + Vanilla JavaScript) progettata per raccogliere, organizzare e avviare istantaneamente tutti i propri collegamenti web su desktop e smartphone.
@@ -49,4 +49,4 @@
 
 ---
 
-*File generato e mantenuto automaticamente da **Raccolta Link** (v8.0).*
+*File generato e mantenuto automaticamente da **Raccolta Link** (v9.0).*
