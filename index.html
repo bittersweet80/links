@@ -1,31 +1,23 @@
 <!DOCTYPE html>
-<html lang="it" data-theme="dark-slate">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<html lang="it" data-theme="dark-slate" style="--wh-aurora-intensity: 0.7; --wh-aurora-image-intensity: 0.2; --wh-font-size-factor: 1;"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Raccolta Link</title>
 
   <!-- Metadati PWA / Modalità App a schermo intero su iOS e Android -->
-  <meta name="application-name" content="Raccolta Link" />
-  <meta name="apple-mobile-web-app-title" content="Raccolta Link" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta id="meta-theme-color" name="theme-color" content="#0b0f17" />
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0f17'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='%2338bdf8' fill-opacity='0.16' stroke='%2338bdf8' stroke-opacity='0.45' stroke-width='2'/%3E%3Cpath d='M35.2 23.2a12 12 0 0 1 3.3 19.3l-12 12a12 12 0 0 1-17-17l4.7-4.7m35.6-1.6 4.7-4.7a12 12 0 0 0-17-17l-12 12a12 12 0 0 0 3.3 19.3' fill='none' stroke='%2338bdf8' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
-  />
-  <link
-    rel="apple-touch-icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%230b0f17'/%3E%3Cpath d='M99 65a34 34 0 0 1 9 54l-34 34a34 34 0 0 1-48-48l13-13m100-5 13-13a34 34 0 0 0-48-48L70 60a34 34 0 0 0 9 54' fill='none' stroke='%2338bdf8' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
-  />
+  <meta name="application-name" content="Raccolta Link">
+  <meta name="apple-mobile-web-app-title" content="Raccolta Link">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta id="meta-theme-color" name="theme-color" content="#0b0f17">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0f17'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='%2338bdf8' fill-opacity='0.16' stroke='%2338bdf8' stroke-opacity='0.45' stroke-width='2'/%3E%3Cpath d='M35.2 23.2a12 12 0 0 1 3.3 19.3l-12 12a12 12 0 0 1-17-17l4.7-4.7m35.6-1.6 4.7-4.7a12 12 0 0 0-17-17l-12 12a12 12 0 0 0 3.3 19.3' fill='none' stroke='%2338bdf8' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%230b0f17'/%3E%3Cpath d='M99 65a34 34 0 0 1 9 54l-34 34a34 34 0 0 1-48-48l13-13m100-5 13-13a34 34 0 0 0-48-48L70 60a34 34 0 0 0 9 54' fill='none' stroke='%2338bdf8' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <style>
     /* ==========================================================================
@@ -47,8 +39,6 @@
       --accent-contrast: #082f49;
       --accent-soft: rgba(56, 189, 248, 0.14);
       --accent-border: rgba(56, 189, 248, 0.35);
-      --favicon-bg: #f8fafc;
-      --favicon-border: #334155;
       --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.28);
       --shadow-float: 0 18px 44px rgba(0, 0, 0, 0.55);
       --scroll-thumb: #2c3852;
@@ -70,8 +60,6 @@
       --accent-contrast: #022c22;
       --accent-soft: rgba(52, 211, 153, 0.14);
       --accent-border: rgba(52, 211, 153, 0.35);
-      --favicon-bg: #f4f4f6;
-      --favicon-border: #2e2e36;
       --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.6);
       --shadow-float: 0 18px 44px rgba(0, 0, 0, 0.85);
       --scroll-thumb: #27272a;
@@ -93,8 +81,6 @@
       --accent-contrast: #1d2530;
       --accent-soft: rgba(136, 192, 208, 0.16);
       --accent-border: rgba(136, 192, 208, 0.38);
-      --favicon-bg: #f8fafc;
-      --favicon-border: #435369;
       --shadow-card: 0 4px 18px rgba(15, 18, 24, 0.25);
       --shadow-float: 0 18px 42px rgba(15, 18, 24, 0.45);
       --scroll-thumb: #4c566a;
@@ -116,8 +102,6 @@
       --accent-contrast: #ffffff;
       --accent-soft: rgba(2, 132, 199, 0.1);
       --accent-border: rgba(2, 132, 199, 0.3);
-      --favicon-bg: #ffffff;
-      --favicon-border: #e2e8f0;
       --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.05);
       --shadow-float: 0 16px 38px rgba(15, 23, 42, 0.16);
       --scroll-thumb: #cbd5e1;
@@ -139,8 +123,6 @@
       --accent-contrast: #ffffff;
       --accent-soft: rgba(180, 83, 9, 0.1);
       --accent-border: rgba(180, 83, 9, 0.28);
-      --favicon-bg: #ffffff;
-      --favicon-border: #dfd4c1;
       --shadow-card: 0 2px 12px rgba(41, 34, 24, 0.05);
       --shadow-float: 0 16px 38px rgba(41, 34, 24, 0.16);
       --scroll-thumb: #d1c5b0;
@@ -254,38 +236,6 @@
       scroll-margin-top: 9.5rem;
     }
 
-    /* Monogramma colorato dello stesso colore della categoria */
-    .mono-badge {
-      width: 20px;
-      height: 20px;
-      border-radius: 5px;
-      border-width: 1px;
-      border-style: solid;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1;
-      flex-shrink: 0;
-    }
-
-    /* Riquadro favicon 20x20 con icona interna 16x16 (bordo minimo di 2px) */
-    .favicon-frame {
-      width: 20px;
-      height: 20px;
-      border-radius: 5px;
-      border: 1px solid var(--favicon-border);
-      background-color: var(--favicon-bg);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      overflow: hidden;
-    }
-
     /* Riga link compatta (32px) con azioni rapide su hover */
     .link-row {
       transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.12s ease;
@@ -344,28 +294,26 @@
       animation: caretBlink 1s infinite;
     }
   </style>
-</head>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-4{bottom:1rem}.bottom-full{bottom:100%}.left-0{left:0px}.left-3{left:0.75rem}.left-4{left:1rem}.right-0{right:0px}.right-2\.5{right:0.625rem}.right-4{right:1rem}.top-0{top:0px}.top-1\/2{top:50%}.top-full{top:100%}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-8{margin-top:2rem;margin-bottom:2rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.ml-0\.5{margin-left:0.125rem}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:0.125rem}.mt-1\.5{margin-top:0.375rem}.mb-1\.5{margin-bottom:0.375rem}.mt-2{margin-top:0.5rem}.mt-1{margin-top:0.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-2{height:0.5rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-1\.5{height:0.375rem}.h-2\.5{height:0.625rem}.max-h-56{max-height:14rem}.max-h-72{max-height:18rem}.max-h-\[90vh\]{max-height:90vh}.max-h-40{max-height:10rem}.min-h-screen{min-height:100vh}.w-0\.5{width:0.125rem}.w-10{width:2.5rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-64{width:16rem}.w-72{width:18rem}.w-8{width:2rem}.w-full{width:100%}.w-1\.5{width:0.375rem}.w-2\.5{width:0.625rem}.w-7{width:1.75rem}.w-9{width:2.25rem}.min-w-0{min-width:0px}.max-w-\[165px\]{max-width:165px}.max-w-\[2560px\]{max-width:2560px}.max-w-\[92vw\]{max-width:92vw}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-\[100px\]{max-width:100px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-grab{cursor:grab}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-decimal{list-style-type:decimal}.list-disc{list-style-type:disc}.appearance-none{-webkit-appearance:none;appearance:none}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-3\.5{gap:0.875rem}.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.125rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.125rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-transparent{border-color:transparent}.bg-black\/65{background-color:rgb(0 0 0 / 0.65)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-rose-400{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.object-contain{object-fit:contain}.p-0\.5{padding:0.125rem}.p-1\.5{padding:0.375rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-2{padding:0.5rem}.p-5{padding:1.25rem}.p-2\.5{padding:0.625rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-0\.5{padding-bottom:0.125rem}.pb-2\.5{padding-bottom:0.625rem}.pb-4{padding-bottom:1rem}.pl-3{padding-left:0.75rem}.pl-9{padding-left:2.25rem}.pr-14{padding-right:3.5rem}.pr-7{padding-right:1.75rem}.pt-1{padding-top:0.25rem}.pt-3{padding-top:0.75rem}.pl-0\.5{padding-left:0.125rem}.pl-4{padding-left:1rem}.pt-0\.5{padding-top:0.125rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-\[10\.5px\]{font-size:10.5px}.text-\[10px\]{font-size:10px}.text-\[11\.5px\]{font-size:11.5px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[12\.5px\]{font-size:12.5px}.text-\[13px\]{font-size:13px}.text-\[9px\]{font-size:9px}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-sky-400{accent-color:#38bdf8}.opacity-60{opacity:0.6}.opacity-80{opacity:0.8}.opacity-85{opacity:0.85}.opacity-30{opacity:0.3}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-\[max-width\]{transition-property:max-width;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-150{transition-duration:150ms}.selection\:bg-sky-500\/30 *::selection{background-color:rgb(14 165 233 / 0.3)}.selection\:bg-sky-500\/30::selection{background-color:rgb(14 165 233 / 0.3)}.hover\:bg-white\/5:hover{background-color:rgb(255 255 255 / 0.05)}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-80:hover{opacity:0.8}.hover\:opacity-85:hover{opacity:0.85}.hover\:opacity-90:hover{opacity:0.9}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-sky-500\/40:focus{--tw-ring-color:rgb(14 165 233 / 0.4)}@media (min-width: 640px){.sm\:left-auto{left:auto}.sm\:block{display:block}.sm\:inline{display:inline}.sm\:w-80{width:20rem}.sm\:w-\[445px\]{width:445px}.sm\:max-w-md{max-width:28rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-4{padding:1rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-\[13px\]{font-size:13px}.sm\:text-\[17px\]{font-size:17px}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:inline{display:inline}.md\:w-\[395px\]{width:395px}}@media (min-width: 1280px){.xl\:inline{display:inline}}</style><link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Raccolta%20Link%22%2C%22short_name%22%3A%22Raccolta%20Link%22%2C%22description%22%3A%22Dashboard%20personale%20rapida%20per%20tutti%20i%20tuoi%20link%22%2C%22start_url%22%3A%22https%3A%2F%2Fbittersweet80.github.io%2Flinks%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230b0f17%22%2C%22theme_color%22%3A%22%230b0f17%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Bcharset%3Dutf-8%2C%253Csvg%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520viewBox%253D%25220%25200%2520512%2520512%2522%253E%253Crect%2520width%253D%2522512%2522%2520height%253D%2522512%2522%2520rx%253D%2522112%2522%2520fill%253D%2522%25230b0f17%2522%252F%253E%253Cpath%2520d%253D%2522M282%2520186a96%252096%25200%25200%25201%252026%2520154l-96%252096a96%252096%25200%25200%25201-136-136l38-38m284-14%252038-38a96%252096%25200%25200%25200-136-136l-96%252096a96%252096%25200%25200%25200%252026%2520154%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%252338bdf8%2522%2520stroke-width%253D%252236%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%252F%253E%253C%252Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"><style data-glasp-print="rule">@media print{[data-glasp-print="hide"]{display:none !important}}</style><style id="highlight-mengshou-style">
+    .highlight-mengshou-wrap {
+        background: #ff9;
+        cursor: pointer;
+    }
+    .highlight-mengshou-wrap.active {
+        background: #ffb;
+    }
+</style></head>
 
 <body class="min-h-screen flex flex-col antialiased selection:bg-sky-500/30">
   <!-- ==========================================================================
        SCHERMATA DI BLOCCO VISUALIZZAZIONE (attiva solo se Protezione Lettura ON)
        ========================================================================== -->
-  <div
-    id="view-lock-screen"
-    style="background-color: var(--bg-page);"
-    class="hidden fixed inset-0 z-40 flex items-center justify-center p-4"
-  >
-    <div
-      style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);"
-      class="w-full max-w-md rounded-2xl border p-6 flex flex-col gap-4"
-    >
+  <div id="view-lock-screen" style="background-color: var(--bg-page);" class="hidden fixed inset-0 z-40 flex items-center justify-center p-4">
+    <div style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);" class="w-full max-w-md rounded-2xl border p-6 flex flex-col gap-4">
       <div class="flex items-center gap-3">
-        <div
-          style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);"
-          class="w-10 h-10 rounded-xl border flex items-center justify-center shrink-0"
-        >
+        <div style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);" class="w-10 h-10 rounded-xl border flex items-center justify-center shrink-0">
           <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"></path>
           </svg>
         </div>
         <div>
@@ -381,37 +329,21 @@
           <label for="view-unlock-pw" style="color: var(--text-secondary);" class="block text-[11px] font-medium mb-1">
             Password di accesso
           </label>
-          <input
-            id="view-unlock-pw"
-            type="password"
-            required
-            placeholder="Inserisci la password..."
-            style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
-            class="w-full h-10 px-3.5 rounded-xl border text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/40"
-          />
+          <input id="view-unlock-pw" type="password" required="" placeholder="Inserisci la password..." style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="w-full h-10 px-3.5 rounded-xl border text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/40">
           <p id="view-unlock-error" class="hidden text-[11px] text-rose-400 mt-1.5"></p>
         </div>
 
         <label class="flex items-center gap-2 text-xs cursor-pointer select-none">
-          <input id="view-unlock-remember" type="checkbox" checked class="rounded accent-sky-400" />
+          <input id="view-unlock-remember" type="checkbox" checked="" class="rounded accent-sky-400">
           <span style="color: var(--text-secondary);">Resta sbloccato su questo browser</span>
         </label>
 
         <div class="flex items-center justify-between gap-2 pt-1">
-          <button
-            type="button"
-            id="btn-view-forgot-pw"
-            style="color: var(--accent);"
-            class="text-xs font-medium hover:underline cursor-pointer"
-          >
+          <button type="button" id="btn-view-forgot-pw" style="color: var(--accent);" class="text-xs font-medium hover:underline cursor-pointer">
             Password dimenticata?
           </button>
 
-          <button
-            type="submit"
-            style="background-color: var(--accent); color: var(--accent-contrast);"
-            class="h-9 px-5 rounded-xl text-xs font-semibold hover:opacity-90 cursor-pointer"
-          >
+          <button type="submit" style="background-color: var(--accent); color: var(--accent-contrast);" class="h-9 px-5 rounded-xl text-xs font-semibold hover:opacity-90 cursor-pointer">
             Accedi
           </button>
         </div>
@@ -424,20 +356,14 @@
        ========================================================================== -->
   <div id="app-shell" class="min-h-screen flex flex-col">
     <!-- HEADER STICKY A 3 RIGHE -->
-    <header
-      style="background-color: var(--bg-header); border-color: var(--border-subtle);"
-      class="sticky top-0 z-30 backdrop-blur-md border-b"
-    >
-      <div id="header-inner-container" class="w-full max-w-[2560px] mx-auto px-3 sm:px-6 pt-3 pb-2.5 flex flex-col gap-2.5 transition-[max-width] duration-150">
+    <header style="background-color: var(--bg-header); border-color: var(--border-subtle);" class="sticky top-0 z-30 backdrop-blur-md border-b">
+      <div id="header-inner-container" class="w-full max-w-[2560px] mx-auto px-3 sm:px-6 pt-3 pb-2.5 flex flex-col gap-2.5 transition-[max-width] duration-150" style="max-width: 1370px;">
         <!-- RIGA 1: Icona Catena, Titolo, Selettore Spazio, Contatore e Impostazioni Layout -->
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-2.5 min-w-0 flex-wrap">
-            <div
-              style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);"
-              class="w-8 h-8 rounded-xl border flex items-center justify-center shadow-xs shrink-0"
-            >
+            <div style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);" class="w-8 h-8 rounded-xl border flex items-center justify-center shadow-xs shrink-0">
               <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244"></path>
               </svg>
             </div>
 
@@ -445,51 +371,31 @@
 
             <!-- Dropdown selettore spazio attivo (es. Personale, Lavoro) -->
             <div id="workspace-selector-wrap" class="relative shrink-0">
-              <button
-                type="button"
-                id="btn-workspace-selector"
-                title="Cambia spazio (scorciatoia rapida: Alt + 1, Alt + 2...)"
-                style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
-                class="h-7 px-3 rounded-full border text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer"
-              >
-                <span id="active-workspace-dot" class="w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
+              <button type="button" id="btn-workspace-selector" title="Cambia spazio (scorciatoia rapida: Alt + 1, Alt + 2...)" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="h-7 px-3 rounded-full border text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer">
+                <span id="active-workspace-dot" class="w-2 h-2 rounded-full bg-sky-400 shrink-0" style="background-color: rgb(56, 189, 248);"></span>
                 <span id="active-workspace-name" class="max-w-[165px] truncate">Personale</span>
                 <svg class="w-3 h-3 opacity-60" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
                 </svg>
               </button>
 
               <!-- Menu spazi -->
-              <div
-                id="workspace-dropdown-menu"
-                style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);"
-                class="hidden absolute left-0 mt-1.5 w-64 rounded-xl border p-1.5 z-50 flex-col gap-1"
-              >
+              <div id="workspace-dropdown-menu" style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);" class="hidden absolute left-0 mt-1.5 w-64 rounded-xl border p-1.5 z-50 flex-col gap-1">
                 <div style="color: var(--text-muted);" class="px-2 py-1 text-[10px] font-semibold uppercase tracking-wider flex items-center justify-between">
                   <span>Spazi / Sezioni</span>
                   <span class="font-mono">Alt+1..9</span>
                 </div>
                 <div id="workspace-options-list" class="flex flex-col gap-0.5 max-h-56 overflow-y-auto card-scroll"></div>
-                <div id="workspace-manage-footer" style="border-color: var(--border-subtle);" class="hidden border-t pt-1 mt-0.5 flex flex-col gap-0.5">
-                  <button
-                    type="button"
-                    id="btn-open-transfer-assistant"
-                    style="color: var(--text-primary);"
-                    class="w-full h-7 px-2 rounded-lg text-xs font-medium text-left hover:bg-white/5 flex items-center gap-1.5 cursor-pointer"
-                  >
+                <div id="workspace-manage-footer" style="border-color: var(--border-subtle);" class="border-t pt-1 mt-0.5 flex flex-col gap-0.5">
+                  <button type="button" id="btn-open-transfer-assistant" style="color: var(--text-primary);" class="w-full h-7 px-2 rounded-lg text-xs font-medium text-left hover:bg-white/5 flex items-center gap-1.5 cursor-pointer">
                     <svg class="w-3.5 h-3.5 opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"></path>
                     </svg>
                     <span>Sposta categorie o link tra spazi...</span>
                   </button>
-                  <button
-                    type="button"
-                    id="btn-open-workspace-manager"
-                    style="color: var(--accent);"
-                    class="w-full h-7 px-2 rounded-lg text-xs font-semibold text-left hover:opacity-85 flex items-center gap-1.5 cursor-pointer"
-                  >
+                  <button type="button" id="btn-open-workspace-manager" style="color: var(--accent);" class="w-full h-7 px-2 rounded-lg text-xs font-semibold text-left hover:opacity-85 flex items-center gap-1.5 cursor-pointer">
                     <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75"></path>
                     </svg>
                     <span>Gestisci o crea spazi...</span>
                   </button>
@@ -497,47 +403,26 @@
               </div>
             </div>
 
-            <span
-              id="total-links-badge"
-              style="background-color: var(--bg-elevated); color: var(--text-muted); border-color: var(--border-subtle);"
-              class="h-7 px-2.5 rounded-lg border text-[11.5px] font-medium inline-flex items-center shrink-0"
-            >
-              10 categorie · 81 link
-            </span>
+            <span id="total-links-badge" style="background-color: var(--bg-elevated); color: var(--text-muted); border-color: var(--border-subtle);" class="h-7 px-2.5 rounded-lg border text-[11.5px] font-medium inline-flex items-center shrink-0">8 categorie · 57 link</span>
           </div>
 
           <!-- Impostazioni Layout Schede & Colonne -->
           <div id="layout-settings-wrap" class="relative hidden sm:block shrink-0">
-            <button
-              type="button"
-              id="btn-layout-settings"
-              title="Configura numero di colonne e larghezza delle schede"
-              style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);"
-              class="h-7 px-2.5 rounded-lg border text-[11.5px] font-medium inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer"
-            >
+            <button type="button" id="btn-layout-settings" title="Configura numero di colonne e larghezza delle schede" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);" class="h-7 px-2.5 rounded-lg border text-[11.5px] font-medium inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer">
               <svg class="w-3.5 h-3.5 opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"></path>
               </svg>
               <span id="layout-summary-label">Colonne: Auto · 320px</span>
               <svg class="w-3 h-3 opacity-60" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
               </svg>
             </button>
 
             <!-- Popover Impostazioni Layout -->
-            <div
-              id="layout-settings-popover"
-              style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);"
-              class="hidden absolute right-0 mt-1.5 w-76 rounded-2xl border p-3.5 z-50 flex-col gap-3"
-            >
+            <div id="layout-settings-popover" style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);" class="absolute right-0 mt-1.5 w-76 rounded-2xl border p-3.5 z-50 flex-col gap-3 hidden">
               <div class="flex items-center justify-between">
                 <span class="text-xs font-bold">Impostazioni Schede &amp; Margini</span>
-                <button
-                  type="button"
-                  id="btn-reset-layout-default"
-                  style="color: var(--accent);"
-                  class="text-[11px] font-semibold hover:underline cursor-pointer"
-                >
+                <button type="button" id="btn-reset-layout-default" style="color: var(--accent);" class="text-[11px] font-semibold hover:underline cursor-pointer">
                   Predefinito
                 </button>
               </div>
@@ -547,11 +432,7 @@
                 <label for="columns-selector" style="color: var(--text-secondary);" class="text-[11px] font-medium">
                   Schede per riga (colonne)
                 </label>
-                <select
-                  id="columns-selector"
-                  style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
-                  class="w-full h-8 px-2.5 rounded-lg border text-xs font-medium cursor-pointer focus:outline-none"
-                >
+                <select id="columns-selector" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="w-full h-8 px-2.5 rounded-lg border text-xs font-medium cursor-pointer focus:outline-none">
                   <option value="auto">Auto (adatta allo schermo)</option>
                   <option value="2">2 colonne</option>
                   <option value="3">3 colonne</option>
@@ -566,22 +447,11 @@
               <!-- Modalità larghezza scheda -->
               <div class="flex flex-col gap-1.5">
                 <span style="color: var(--text-secondary);" class="text-[11px] font-medium">Larghezza schede</span>
-                <div
-                  style="background-color: var(--bg-elevated); border-color: var(--border-subtle);"
-                  class="grid grid-cols-2 p-0.5 rounded-lg border text-[11.5px] font-semibold"
-                >
-                  <button
-                    type="button"
-                    id="btn-width-mode-fixed"
-                    class="h-7 rounded-md transition-colors cursor-pointer"
-                  >
+                <div style="background-color: var(--bg-elevated); border-color: var(--border-subtle);" class="grid grid-cols-2 p-0.5 rounded-lg border text-[11.5px] font-semibold">
+                  <button type="button" id="btn-width-mode-fixed" class="h-7 rounded-md transition-colors cursor-pointer" style="background-color: var(--accent); color: var(--accent-contrast);">
                     Fissa (px)
                   </button>
-                  <button
-                    type="button"
-                    id="btn-width-mode-auto"
-                    class="h-7 rounded-md transition-colors cursor-pointer"
-                  >
+                  <button type="button" id="btn-width-mode-auto" class="h-7 rounded-md transition-colors cursor-pointer" style="background-color: transparent; color: var(--text-secondary);">
                     Auto (fluida)
                   </button>
                 </div>
@@ -594,29 +464,12 @@
                     Larghezza singola scheda
                   </label>
                   <div class="flex items-center gap-1">
-                    <input
-                      id="card-width-number"
-                      type="number"
-                      min="240"
-                      max="560"
-                      step="10"
-                      value="320"
-                      style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
-                      class="w-16 h-7 px-2 rounded-lg border text-xs font-mono text-right focus:outline-none"
-                    />
+                    <input id="card-width-number" type="number" min="240" max="560" step="10" value="320" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="w-16 h-7 px-2 rounded-lg border text-xs font-mono text-right focus:outline-none">
                     <span style="color: var(--text-muted);" class="text-[11px] font-mono">px</span>
                   </div>
                 </div>
 
-                <input
-                  id="card-width-range"
-                  type="range"
-                  min="240"
-                  max="560"
-                  step="10"
-                  value="320"
-                  class="w-full accent-sky-400 cursor-pointer"
-                />
+                <input id="card-width-range" type="range" min="240" max="560" step="10" value="320" class="w-full accent-sky-400 cursor-pointer">
 
                 <div class="grid grid-cols-4 gap-1">
                   <button type="button" data-width-preset="280" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);" class="h-6 rounded border text-[10.5px] font-mono hover:opacity-90 cursor-pointer">280px</button>
@@ -627,13 +480,7 @@
               </div>
 
               <!-- Riepilogo calcolo margini -->
-              <div
-                id="layout-calc-info"
-                style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);"
-                class="px-2.5 py-2 rounded-lg border text-[10.5px] leading-snug"
-              >
-                Margini destro e sinistro calcolati automaticamente per centrare le schede.
-              </div>
+              <div id="layout-calc-info" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);" class="px-2.5 py-2 rounded-lg border text-[10.5px] leading-snug"><strong>4</strong> schede × <strong>320px</strong> = <span class="font-mono">1322px</span><br>Margini laterali automatici: <strong>~111px</strong> per lato</div>
             </div>
           </div>
         </div>
@@ -642,39 +489,15 @@
         <div class="flex flex-wrap items-center justify-between gap-2">
           <!-- Campo di ricerca con indicatore "/" allineato a destra -->
           <div class="relative w-full md:w-[395px] max-w-full shrink-0">
-            <svg
-              style="color: var(--text-muted);"
-              class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+            <svg style="color: var(--text-muted);" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z"></path>
             </svg>
-            <input
-              id="search-input"
-              type="text"
-              autocomplete="off"
-              placeholder="Cerca link, monogramma o URL..."
-              style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
-              class="w-full h-9 pl-9 pr-14 rounded-xl border text-xs sm:text-[13px] focus:outline-none focus:ring-2 focus:ring-sky-500/40"
-            />
+            <input id="search-input" type="text" autocomplete="off" placeholder="Cerca link, monogramma o URL..." style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="w-full h-9 pl-9 pr-14 rounded-xl border text-xs sm:text-[13px] focus:outline-none focus:ring-2 focus:ring-sky-500/40">
             <div class="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1.5">
-              <button
-                id="clear-search-btn"
-                type="button"
-                aria-label="Cancella filtro"
-                style="color: var(--text-muted);"
-                class="hidden w-5 h-5 rounded-md flex items-center justify-center text-xs hover:opacity-80 cursor-pointer"
-              >
+              <button id="clear-search-btn" type="button" aria-label="Cancella filtro" style="color: var(--text-muted);" class="hidden w-5 h-5 rounded-md flex items-center justify-center text-xs hover:opacity-80 cursor-pointer">
                 ✕
               </button>
-              <kbd
-                title="Premi / per cercare"
-                style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-muted);"
-                class="px-1.5 py-0.5 rounded-md border text-[11px] font-mono font-semibold leading-none select-none pointer-events-none"
-              >
+              <kbd title="Premi / per cercare" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-muted);" class="px-1.5 py-0.5 rounded-md border text-[11px] font-mono font-semibold leading-none select-none pointer-events-none">
                 /
               </kbd>
             </div>
@@ -684,101 +507,57 @@
           <div class="flex items-center justify-end gap-1.5 flex-wrap ml-auto">
             <!-- Selettore Stile / Tema -->
             <div class="relative">
-              <select
-                id="theme-selector"
-                aria-label="Scegli stile grafico"
-                title="Scegli stile grafico"
-                style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
-                class="h-9 pl-3 pr-7 rounded-xl border text-xs font-medium appearance-none cursor-pointer focus:outline-none"
-              >
+              <select id="theme-selector" aria-label="Scegli stile grafico" title="Scegli stile grafico" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="h-9 pl-3 pr-7 rounded-xl border text-xs font-medium appearance-none cursor-pointer focus:outline-none">
                 <option value="dark-slate">Scuro Notte</option>
                 <option value="oled-black">Nero OLED</option>
                 <option value="nordic-night">Nordico</option>
                 <option value="paper-light">Carta Chiara</option>
                 <option value="warm-sepia">Seppia Caldo</option>
               </select>
-              <svg
-                style="color: var(--text-muted);"
-                class="w-3 h-3 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+              <svg style="color: var(--text-muted);" class="w-3 h-3 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
               </svg>
             </div>
 
             <!-- Pillola stato Online ✓ (visibile quando Sync GitHub è attivo) -->
-            <div
-              id="online-status-pill"
-              style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);"
-              class="hidden h-9 px-3 rounded-xl border text-xs font-medium items-center gap-1.5 shrink-0 select-none"
-            >
-              <span id="online-status-dot" class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
-              <span id="online-status-text">Online ✓</span>
+            <div id="online-status-pill" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);" class="h-9 px-3 rounded-xl border text-xs font-medium items-center gap-1.5 shrink-0 select-none inline-flex" title="Salvataggio...">
+              <span id="online-status-dot" class="w-2 h-2 rounded-full shrink-0 bg-amber-400 animate-pulse"></span>
+              <span id="online-status-text">Sync...</span>
             </div>
 
             <!-- Bottone Quick Launcher -->
-            <button
-              type="button"
-              id="btn-open-launcher"
-              title="Apri Quick Launcher trasversale su tutti gli spazi (puoi anche iniziare a digitare subito)"
-              style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);"
-              class="h-9 px-3 rounded-xl border text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer"
-            >
+            <button type="button" id="btn-open-launcher" title="Apri Quick Launcher trasversale su tutti gli spazi (puoi anche iniziare a digitare subito)" style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);" class="h-9 px-3 rounded-xl border text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer">
               <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
               </svg>
               <span class="hidden sm:inline">Quick Launcher</span>
             </button>
 
             <!-- Pulsante + Link (visibile quando sbloccato) -->
-            <button
-              type="button"
-              id="btn-add-link"
-              style="background-color: var(--accent); color: var(--accent-contrast);"
-              class="h-9 px-3.5 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer"
-            >
+            <button type="button" id="btn-add-link" style="background-color: var(--accent); color: var(--accent-contrast);" class="h-9 px-3.5 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer">
               <span class="text-sm leading-none font-bold">+</span>
               <span>Link</span>
             </button>
 
             <!-- Pulsante Modifica / Riordina (visibile quando sbloccato) -->
-            <button
-              type="button"
-              id="btn-toggle-edit"
-              style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
-              class="h-9 px-3 rounded-xl border text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer"
-            >
+            <button type="button" id="btn-toggle-edit" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="h-9 px-3 rounded-xl border text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer">
               <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z"></path>
               </svg>
               <span id="edit-btn-label" class="hidden md:inline">Modifica / Riordina</span>
             </button>
 
             <!-- Pulsante Lucchetto / Sync GitHub -->
-            <button
-              type="button"
-              id="btn-lock-sync"
-              style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
-              class="h-9 px-3 rounded-xl border text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer"
-            >
-              <span id="lock-icon-wrap" class="inline-flex items-center"></span>
-              <span id="lock-btn-label">Sync &amp; Password</span>
-              <span id="sync-status-dot" class="hidden w-2 h-2 rounded-full"></span>
+            <button type="button" id="btn-lock-sync" style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);" class="h-9 px-3 rounded-xl border text-xs font-semibold inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer">
+              <span id="lock-icon-wrap" class="inline-flex items-center"><svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5V6.75a4.5 4.5 0 119 0v3.75M3.75 21.75h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H3.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"></path></svg></span>
+              <span id="lock-btn-label">Sbloccato</span>
+              <span id="sync-status-dot" class="w-2 h-2 rounded-full bg-amber-400 animate-pulse" title="Salvataggio..."></span>
             </button>
 
             <!-- Pulsante Esporta / Backup / Import -->
-            <button
-              type="button"
-              id="btn-backup"
-              title="Esporta backup JSON/HTML o importa preferiti dal browser"
-              style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);"
-              class="h-9 px-3 rounded-xl border text-xs font-medium inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer"
-            >
+            <button type="button" id="btn-backup" title="Esporta backup JSON/HTML o importa preferiti dal browser" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);" class="h-9 px-3 rounded-xl border text-xs font-medium inline-flex items-center gap-1.5 hover:opacity-90 cursor-pointer">
               <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"></path>
               </svg>
               <span class="hidden xl:inline">Esporta / Importa</span>
             </button>
@@ -786,63 +565,33 @@
         </div>
 
         <!-- RIGA 3: Pillole categorie scorrevoli (trascinamento mouse + rotellina orizzontale) -->
-        <nav
-          id="category-pills-scroller"
-          aria-label="Categorie"
-          title="Trascina o usa la rotellina del mouse per scorrere le categorie"
-          class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 cursor-grab select-none"
-        >
+        <nav id="category-pills-scroller" aria-label="Categorie" title="Trascina o usa la rotellina del mouse per scorrere le categorie" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 cursor-grab select-none">
           <div id="category-pills" class="flex items-center gap-1.5"></div>
         </nav>
       </div>
     </header>
 
     <!-- BANNER MODALITÀ MODIFICA / RIORDINO -->
-    <div
-      id="edit-mode-banner"
-      style="background-color: var(--accent-soft); border-color: var(--accent-border);"
-      class="hidden border-b"
-    >
+    <div id="edit-mode-banner" style="background-color: var(--accent-soft); border-color: var(--accent-border);" class="border-b hidden">
       <div class="w-full max-w-[2560px] mx-auto px-3 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
         <div class="flex items-center gap-2">
           <span style="color: var(--accent);" class="font-semibold">Modalità Modifica attiva:</span>
           <span style="color: var(--text-secondary);">trascina i link, usa <strong>★</strong> per fissare in alto o controlla i siti non raggiungibili.</span>
         </div>
         <div class="flex items-center gap-2 flex-wrap">
-          <button
-            type="button"
-            id="btn-check-dead-links"
-            title="Verifica in background se alcuni link salvati non rispondono più"
-            style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary);"
-            class="h-7 px-2.5 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer inline-flex items-center gap-1"
-          >
+          <button type="button" id="btn-check-dead-links" title="Verifica in background se alcuni link salvati non rispondono più" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary);" class="h-7 px-2.5 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer inline-flex items-center gap-1">
             <svg class="w-3.5 h-3.5 opacity-85" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
             </svg>
             <span id="btn-check-links-label">Controlla link</span>
           </button>
-          <button
-            type="button"
-            id="btn-banner-transfer"
-            style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary);"
-            class="h-7 px-2.5 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer"
-          >
+          <button type="button" id="btn-banner-transfer" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary);" class="h-7 px-2.5 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer">
             ⇄ Sposta tra spazi
           </button>
-          <button
-            type="button"
-            id="btn-add-category"
-            style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary);"
-            class="h-7 px-2.5 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer"
-          >
+          <button type="button" id="btn-add-category" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary);" class="h-7 px-2.5 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer">
             + Nuova categoria
           </button>
-          <button
-            type="button"
-            id="btn-done-edit"
-            style="background-color: var(--accent); color: var(--accent-contrast);"
-            class="h-7 px-3 rounded-lg text-xs font-semibold hover:opacity-90 cursor-pointer"
-          >
+          <button type="button" id="btn-done-edit" style="background-color: var(--accent); color: var(--accent-contrast);" class="h-7 px-3 rounded-lg text-xs font-semibold hover:opacity-90 cursor-pointer">
             Fine modifiche
           </button>
         </div>
@@ -851,24 +600,15 @@
 
     <!-- CONTENUTO PRINCIPALE: GRIGLIA MULTI-RIGA -->
     <main class="flex-1 w-full max-w-[2560px] mx-auto px-3 sm:px-6 py-4">
-      <div id="categories-grid" data-width-mode="fixed" data-cols="auto" class="categories-grid"></div>
+      <div id="categories-grid" data-width-mode="fixed" data-cols="auto" class="categories-grid" style="grid-template-columns: repeat(4, 320px); grid-auto-rows: 370px; justify-content: center;"></div>
 
       <!-- Stato vuoto ricerca -->
-      <div
-        id="empty-search-state"
-        style="background-color: var(--bg-card); border-color: var(--border-subtle);"
-        class="hidden rounded-2xl border p-8 text-center max-w-md mx-auto my-8"
-      >
+      <div id="empty-search-state" style="background-color: var(--bg-card); border-color: var(--border-subtle);" class="hidden rounded-2xl border p-8 text-center max-w-md mx-auto my-8">
         <p class="text-sm font-semibold mb-1">Nessun risultato trovato</p>
         <p style="color: var(--text-secondary);" class="text-xs mb-4">
           Prova a cercare un altro termine, monogramma o dominio.
         </p>
-        <button
-          type="button"
-          id="btn-reset-filter"
-          style="background-color: var(--accent); color: var(--accent-contrast);"
-          class="h-8 px-4 rounded-lg text-xs font-semibold cursor-pointer"
-        >
+        <button type="button" id="btn-reset-filter" style="background-color: var(--accent); color: var(--accent-contrast);" class="h-8 px-4 rounded-lg text-xs font-semibold cursor-pointer">
           Mostra tutti i link
         </button>
       </div>
@@ -876,13 +616,10 @@
 
     <!-- FOOTER DISCRETO CON VERSIONE CORRENTE -->
     <footer class="w-full max-w-[2560px] mx-auto px-3 sm:px-6 pb-4 pt-1 text-center">
-      <div
-        style="color: var(--text-muted);"
-        class="inline-flex items-center justify-center gap-1.5 text-[11px] font-medium select-none"
-      >
+      <div style="color: var(--text-muted);" class="inline-flex items-center justify-center gap-1.5 text-[11px] font-medium select-none">
         <span>Raccolta Link</span>
         <span>·</span>
-        <span id="footer-version-label" class="font-mono">Versione v1.0</span>
+        <span id="footer-version-label" class="font-mono" title="Creata/aggiornata il 03/12/2026, 01:20">Versione v4.0</span>
       </div>
     </footer>
   </div>
@@ -890,23 +627,11 @@
   <!-- ==========================================================================
        POPUP DISCRETO QUICK LAUNCHER (Trasversale su tutti gli Spazi)
        ========================================================================== -->
-  <div
-    id="quick-launcher-popup"
-    style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);"
-    class="hidden fixed bottom-4 right-4 left-4 sm:left-auto sm:w-[445px] rounded-2xl border z-40 overflow-hidden launcher-animate"
-    role="dialog"
-    aria-label="Quick Launcher da tastiera"
-  >
+  <div id="quick-launcher-popup" style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);" class="hidden fixed bottom-4 right-4 left-4 sm:left-auto sm:w-[445px] rounded-2xl border z-40 overflow-hidden launcher-animate" role="dialog" aria-label="Quick Launcher da tastiera">
     <!-- Barra superiore query -->
-    <div
-      style="background-color: var(--bg-elevated); border-color: var(--border-subtle);"
-      class="px-3.5 py-2.5 border-b flex items-center justify-between gap-2"
-    >
+    <div style="background-color: var(--bg-elevated); border-color: var(--border-subtle);" class="px-3.5 py-2.5 border-b flex items-center justify-between gap-2">
       <div class="flex items-center gap-2 min-w-0">
-        <span
-          style="background-color: var(--accent-soft); color: var(--accent); border-color: var(--accent-border);"
-          class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded border shrink-0"
-        >
+        <span style="background-color: var(--accent-soft); color: var(--accent); border-color: var(--accent-border);" class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded border shrink-0">
           Quick
         </span>
         <div class="font-mono text-sm font-semibold truncate flex items-center">
@@ -916,20 +641,10 @@
       </div>
 
       <div class="flex items-center gap-1.5 shrink-0">
-        <span
-          id="launcher-priority-badge"
-          style="background-color: var(--bg-card); color: var(--text-secondary); border-color: var(--border-subtle);"
-          class="text-[10px] font-medium px-2 py-0.5 rounded-full border"
-        >
+        <span id="launcher-priority-badge" style="background-color: var(--bg-card); color: var(--text-secondary); border-color: var(--border-subtle);" class="text-[10px] font-medium px-2 py-0.5 rounded-full border">
           Monogramma
         </span>
-        <button
-          type="button"
-          id="btn-close-launcher"
-          aria-label="Chiudi Quick Launcher"
-          style="color: var(--text-muted);"
-          class="w-6 h-6 rounded-md flex items-center justify-center text-xs hover:opacity-80 cursor-pointer"
-        >
+        <button type="button" id="btn-close-launcher" aria-label="Chiudi Quick Launcher" style="color: var(--text-muted);" class="w-6 h-6 rounded-md flex items-center justify-center text-xs hover:opacity-80 cursor-pointer">
           ✕
         </button>
       </div>
@@ -939,10 +654,7 @@
     <div id="launcher-results" class="max-h-72 overflow-y-auto card-scroll p-1.5 flex flex-col gap-1"></div>
 
     <!-- Footer scorciatoie tastiera -->
-    <div
-      style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-muted);"
-      class="px-3.5 py-1.5 border-t text-[10.5px] flex items-center justify-between gap-2"
-    >
+    <div style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-muted);" class="px-3.5 py-1.5 border-t text-[10.5px] flex items-center justify-between gap-2">
       <span>Tutti gli spazi (priorità allo spazio attivo)</span>
       <span class="font-mono">↑↓ scorri · Invio ↵ apri · Esc</span>
     </div>
@@ -951,41 +663,123 @@
   <!-- ==========================================================================
        CONTENITORE FINESTRE MODALI
        ========================================================================== -->
-  <div
-    id="modal-backdrop"
-    class="hidden fixed inset-0 z-50 bg-black/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4"
-  >
-    <div
-      id="modal-card"
-      style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);"
-      class="w-full max-w-lg rounded-2xl border overflow-hidden"
-    ></div>
+  <div id="modal-backdrop" class="fixed inset-0 z-50 bg-black/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 hidden">
+    <div id="modal-card" style="background-color: var(--bg-card); border-color: var(--border-strong); box-shadow: var(--shadow-float);" class="w-full max-w-lg rounded-2xl border overflow-hidden">
+            <div class="p-5 flex flex-col gap-3.5 max-h-[90vh] overflow-y-auto">
+              <div class="flex items-center justify-between">
+                <h3 class="text-base font-bold">Stato Protezione &amp; Sync</h3>
+                <button type="button" data-close-modal="true" style="color: var(--text-secondary);" class="w-7 h-7 rounded-lg text-lg font-bold cursor-pointer">×</button>
+              </div>
+
+              <div style="background-color: var(--bg-elevated); border-color: var(--border-subtle);" class="p-3 rounded-xl border text-xs flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div><span style="color: var(--text-secondary);">Accesso modifiche:</span> <strong>Sbloccato</strong></div>
+                  <span style="background-color: var(--accent-soft); color: var(--accent); border-color: var(--accent-border);" class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md border">
+                    v1.0
+                  </span>
+                </div>
+                <div><span style="color: var(--text-secondary);">Protezione visualizzazione:</span> Disattivata (visibile in chiaro)</div>
+                <div><span style="color: var(--text-secondary);">Versione creata/aggiornata:</span> <strong>01/12/2026, 20:55</strong></div>
+                <div><span style="color: var(--text-secondary);">Contenuto attuale:</span> <strong>2 spazi · 72 link</strong></div>
+                <div><span style="color: var(--text-secondary);">Sincronizzazione GitHub:</span> Attiva su <strong>bittersweet80/links</strong> (index.html + <code class="font-mono">README.md</code> &amp; <code class="font-mono">CHANGELOG.md</code>)</div>
+                <div><span style="color: var(--text-secondary);">Archivio <code class="font-mono">storico/</code> (update minori):</span> <strong>Trimestrale (se modificato)</strong></div>
+                <div><span style="color: var(--text-secondary);">Backup Email (davidelocaputo@gmail.com):</span> <strong>Trimestrale (se modificato)</strong></div>
+              </div>
+
+              <div style="background-color: var(--bg-elevated); border-color: var(--border-subtle);" class="p-3 rounded-xl border flex flex-col gap-1.5 text-xs">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-bold">Failsafe — Codice di Ripristino (entrambe le password)</span>
+                        <div class="flex items-center gap-1.5">
+                          <button type="button" id="btn-toggle-status-rc" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-secondary);" class="h-6 px-2 rounded border text-[10.5px] font-medium cursor-pointer">Mostra</button>
+                          <button type="button" id="btn-copy-status-rc" style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);" class="h-6 px-2 rounded border text-[10.5px] font-semibold cursor-pointer">Copia</button>
+                        </div>
+                      </div>
+                      <div class="flex items-center justify-between gap-2">
+                        <code id="status-rc-display" style="color: var(--accent);" class="font-mono text-xs font-bold tracking-wider">RL-••••-••••-••••</code>
+                        <span style="color: var(--text-muted);" class="text-[10.5px]">Sblocca e reimposta sia lettura sia modifiche</span>
+                      </div>
+                    </div>
+
+              <!-- Upload nuova versione con icona "i" e baloon hover -->
+              <div style="background-color: var(--bg-elevated); border-color: var(--border-subtle);" class="p-3 rounded-xl border flex flex-col gap-2.5">
+                <div class="flex items-center gap-2">
+                  <label id="lbl-upgrade-html" style="background-color: var(--bg-card); border-color: var(--accent-border); color: var(--accent);" class="flex-1 h-9 px-3.5 rounded-lg border text-xs font-semibold inline-flex items-center justify-center gap-1.5 hover:opacity-90 cursor-pointer">
+                    <svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"></path>
+                    </svg>
+                    <span id="lbl-upgrade-html-text">Invio email con 3 allegati...</span>
+                    <input id="input-upgrade-html-file" type="file" accept=".html,text/html" class="hidden">
+                  </label>
+
+                  <div id="upgrade-info-wrap" class="relative shrink-0">
+                    <button type="button" id="btn-upgrade-info" aria-label="Informazioni sull'upload della nuova versione" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--accent);" class="w-9 h-9 rounded-lg border text-xs font-serif italic font-bold inline-flex items-center justify-center hover:opacity-90 cursor-pointer">
+                      i
+                    </button>
+
+                    <div id="upgrade-info-balloon" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary); box-shadow: var(--shadow-float);" class="absolute right-0 bottom-full mb-2 w-72 sm:w-80 p-3.5 rounded-xl border text-[11px] leading-relaxed z-50 hidden">
+                      <div class="font-bold mb-1" style="color: var(--accent);">Come funziona l'Upload nuova versione</div>
+                      <p class="mb-2" style="color: var(--text-secondary);">
+                        Caricando un nuovo file <code class="font-mono">.html</code> aggiornato, la pagina incrementa la versione principale (<span class="font-mono">v1.x → v2.0</span>), conserva tutti i tuoi dati, aggiorna <code class="font-mono">README.md</code> e <code class="font-mono">CHANGELOG.md</code>, archivia i 3 file in <code class="font-mono">storico/</code> su GitHub e li invia via email:
+                      </p>
+                      <ul class="list-disc pl-4 space-y-0.5" style="color: var(--text-secondary);">
+                        <li><strong>index_v…_old.html</strong>: versione precedente con data e ora</li>
+                        <li><strong>index_v…_new.html</strong>: nuova versione appena generata</li>
+                        <li><strong>raccolta-link_v…_backup.json</strong>: backup completo di spazi, categorie e link</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="upgrade-html-feedback" class="rounded-lg p-2.5 text-[11.5px] leading-relaxed hidden" style="background-color: rgba(244, 63, 94, 0.12); border-color: var(--accent-border); color: rgb(253, 164, 175);">Pubblicazione su GitHub non riuscita: index.html does not match aa84cc5d2ffa573d5f10090ceda39f4e31dff754<div style="color: var(--accent);" class="mt-1 font-medium">✓ Email inviata a <strong>davidelocaputo@gmail.com</strong> con i 3 allegati (<code class="font-mono">_old.html</code>, <code class="font-mono">_new.html</code>, <code class="font-mono">_backup.json</code>).</div></div>
+              </div>
+
+              <!-- Storico automatico ultime 5 versioni -->
+              <div style="background-color: var(--bg-elevated); border-color: var(--border-subtle);" class="p-3 rounded-xl border flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold">Backup rapidi locali (ultime 5 versioni)</span>
+                  <span style="color: var(--text-muted);" class="text-[10.5px]">0/5</span>
+                </div>
+                <div class="flex flex-col gap-1.5 max-h-40 overflow-y-auto card-scroll">
+                  <div style="color: var(--text-muted);" class="text-[11px] py-1">Nessun backup precedente ancora registrato: verrà creato automaticamente alla prima modifica.</div>
+                </div>
+                <div id="backup-restore-confirm-box" class="hidden pt-1"></div>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <button type="button" id="btn-sync-now" style="background-color: var(--accent); color: var(--accent-contrast);" class="h-9 px-4 rounded-lg text-xs font-semibold hover:opacity-90 cursor-pointer" disabled="">Sincronizzazione in corso...</button>
+                      <button type="button" id="btn-archive-gh-now" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="h-9 px-4 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer">Archivia ora in storico/ su GitHub (.html + .json)</button>
+
+                <button type="button" id="btn-send-monthly-backup-now" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="h-9 px-4 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer">Invia ora email di prova / backup completo (index.html + .json)</button>
+                      <div id="status-email-test-feedback" class="rounded-lg border p-2.5 text-[11px] leading-relaxed" style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--text-primary);"><strong style="color: var(--accent);">✓ Email inviata a davidelocaputo@gmail.com!</strong><br>Controlla la tua posta (anche in <strong>Spam / Promozioni</strong>) e clicca sul pulsante <strong>Activate Form</strong> nell'email di FormSubmit se è la prima attivazione.</div>
+
+                <button type="button" id="btn-edit-vault-settings" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="h-9 px-4 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer">Modifica Password / Impostazioni Sync &amp; Email</button>
+
+                <button type="button" id="btn-lock-now" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);" class="h-9 px-4 rounded-lg border text-xs font-semibold hover:opacity-90 cursor-pointer">Blocca ora</button>
+
+                <button type="button" id="btn-disable-vault" style="color: #f87171;" class="h-8 px-3 rounded-lg text-xs font-medium hover:underline cursor-pointer">Rimuovi protezione password</button>
+              </div>
+            </div>
+          </div>
   </div>
 
   <!-- ==========================================================================
        TOAST NOTIFICHE DISCRETE (con eventuale icona ? e baloon informativo)
        ========================================================================== -->
-  <div
-    id="toast-banner"
-    style="background-color: var(--bg-elevated); border-color: var(--border-strong); color: var(--text-primary); box-shadow: var(--shadow-float);"
-    class="hidden fixed bottom-4 left-4 z-50 px-3.5 py-2.5 rounded-xl border text-xs font-medium flex items-center gap-2 max-w-[92vw] sm:max-w-md"
-  >
-    <span id="toast-text" class="leading-snug"></span>
-    <div id="toast-help-wrap" class="hidden relative shrink-0">
-      <button
-        type="button"
-        id="toast-help-btn"
-        aria-label="Come risolvere"
-        style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--accent);"
-        class="w-5 h-5 rounded-full border text-[11px] font-bold inline-flex items-center justify-center cursor-pointer"
-      >
+  <div id="toast-banner" style="background-color: var(--bg-elevated); border-color: var(--border-strong); color: var(--text-primary); box-shadow: var(--shadow-float);" class="fixed bottom-4 left-4 z-50 px-3.5 py-2.5 rounded-xl border text-xs font-medium flex items-center gap-2 max-w-[92vw] sm:max-w-md hidden">
+    <span id="toast-text" class="leading-snug">Sync GitHub non riuscita: index.html does not match aa84cc5d2ffa573d5f10090ceda39f4e31dff754</span>
+    <div id="toast-help-wrap" class="relative shrink-0">
+      <button type="button" id="toast-help-btn" aria-label="Come risolvere" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--accent);" class="w-5 h-5 rounded-full border text-[11px] font-bold inline-flex items-center justify-center cursor-pointer">
         ?
       </button>
-      <div
-        id="toast-help-balloon"
-        style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary); box-shadow: var(--shadow-float);"
-        class="hidden absolute bottom-full right-0 mb-2 w-72 sm:w-80 p-3 rounded-xl border text-[11px] font-normal leading-relaxed z-50"
-      ></div>
+      <div id="toast-help-balloon" style="background-color: var(--bg-card); border-color: var(--border-strong); color: var(--text-primary); box-shadow: var(--shadow-float);" class="hidden absolute bottom-full right-0 mb-2 w-72 sm:w-80 p-3 rounded-xl border text-[11px] font-normal leading-relaxed z-50">
+              <div class="font-bold mb-1" style="color: var(--accent);">Token GitHub scaduto o non valido?</div>
+              <p class="mb-1.5" style="color: var(--text-secondary);">I tuoi link restano intatti. Per rinnovare il collegamento in 30 secondi:</p>
+              <ol class="list-decimal pl-4 space-y-1">
+                <li>Su GitHub apri <strong>Settings → Developer settings → Personal access tokens → Fine-grained tokens</strong>.</li>
+                <li>Clicca sul tuo token e premi <strong>Regenerate</strong> (oppure creane uno nuovo con permesso <em>Contents: Read and write</em>) e copialo.</li>
+                <li>Torna qui, clicca in alto su <strong>Sbloccato → Modifica Password / Impostazioni Sync &amp; Email</strong>, incolla il nuovo token e salva.</li>
+              </ol>
+            </div>
     </div>
   </div>
 
@@ -999,14 +793,14 @@
     const DEFAULT_CARD_WIDTH_MODE = "fixed";
     const DEFAULT_CARD_WIDTH_PX = 320;
     const PREVIEW_LAUNCHER_ON_LOAD = false;
-    const CATALOG_REVISION = 1796257129795;
-    const APP_VERSION_MAJOR = 2;
+    const CATALOG_REVISION = 1796257260239;
+    const APP_VERSION_MAJOR = 4;
     const APP_VERSION_MINOR = 0;
-    const APP_VERSION_CREATED_AT = "03/12/2026, 01:18";
+    const APP_VERSION_CREATED_AT = "03/12/2026, 01:20";
     const VIEW_PROTECTION_ENABLED = false;
     const ENCRYPTED_VIEW_DATA = "";
     const ENCRYPTED_SYNC_VAULT = "{\"v\":2,\"pw\":{\"s\":\"MFxOKRoTSdb68ulrP9/XrA==\",\"i\":\"oxdO9b9r/7sGliEi\",\"c\":\"Z/2Ym928/g1TlLo0vA+wzcghmKoEKXIIfFA3pZeTCETXwhmjIcsEjIQYctMd7WHYIqiIdtSQMZudloRGmXAzn9B17/KhxVb/632xq83S9JqWcBfdThaI0/JCtf/g97XdAmOGNA+Iz1feln22ZIf8Kh9+TbkLiKfVsY7LPv0eu799YDUenxKKgJGvpI3NTmc3ZajL0W6+aUYpK3pRFYDy7RI6V8zDCfzaYA+g+iezGxfFGBJuat+LLFmriHKYkWZHGEakznNMtonHhVPBRlEuTylpBRxFU1rpQLUeq85/qwtXu2TgW/UdR3XWoRuKX2yVTyi953aSLdfgIn2frtPjpmJjxfBNoD8K61ucS3O+XOg++hSOi6wiLM90nIfYbNRIqZtPlnMl1rRl/hhVOTgXxVADGzOZ4jibKuBtoK3jqU9jWNz7eLJOyc8pVsgx6TELWATtXKxsJ8E8OTbLC5w7lz33HUYzm5C8Tu3ABskfwpG3butHtsV2uj2bwXjBjsDgVncKndWIBlBDAOEfuPgPigU0JgFn\"},\"rc\":{\"s\":\"MPmkPKmvMTtqD17K4b7TcA==\",\"i\":\"yIio1BETQAZj+iqV\",\"c\":\"lpuYEtPmJigQhPxS00O3EcLkYZZFN3Qpqy6RXZYuKYUoIMLw8gaS1vMbk+NLRV0t2EFzEyk3jO5Iq/35I/YPb0kba2YeqJaG9q3VGcJ8tqqHBcE5HWE60M9WMrM37UiohjJE5apHO7wQ6tdlEHjhH6KS2H7B+Dr8HYBaOXKDJs80TsBid2D7w5/GnU1wEXsr7biw4VOxGvYUUQEVD7YbD2woNCHSulmHWGUdhyPmGayrzjUeiRIusydvCwhxOIRG1QonEftwqEg2exjhwCuPuruE3NIZNjls77yvDOftwAJfUEPga9yJHIrqzg77cy8ir+//vLJryCsUO1EQUJYg6OnHaeilT0371Vc2SG5Xf7qhvzyWqCGG7Jw1fSvPw8ka8oJQjLw/W5lbyXlFE5SPLMrxkT2JarRUG38QopeayaDo9dXERLDHEFrHmx6XyZ99/8v7RmxdtGFK70xv3SD6O+FQNjoeOcVqmJIn8Ki8ByRC/o0keMKHk5i/mBsHJnHbW4l9Y5rGstedNFOzVAPznKR57CIq\"}}";
-    const EMBEDDED_VERSION_BACKUPS = [{"id":"bk-1796257129792-efwb","version":"v1.0","createdAt":"01/12/2026, 20:55","savedAt":"03/12/2026, 01:18","reason":"Upload nuova versione (raccolta_link_1.html)","workspacesCount":2,"linksCount":72,"activeWorkspaceId":"ws-personale","theme":"dark-slate","workspaces":[{"id":"ws-personale","name":"Personale","color":"#38bdf8","categories":[{"id":"cat-quotidiano","title":"Quotidiano & Posta","color":"#38bdf8","links":[{"id":"l-gm","mono":"GM","title":"Gmail","url":"https://mail.google.com","desc":"Posta elettronica personale Google","tags":["email","posta","google"],"pinned":true},{"id":"l-gc","mono":"GC","title":"Google Calendar","url":"https://calendar.google.com","desc":"Agenda, appuntamenti e promemoria","tags":["calendario","agenda"]},{"id":"l-gd","mono":"GD","title":"Google Drive","url":"https://drive.google.com","desc":"Archivio cloud e documenti condivisi","tags":["cloud","file","documenti"]},{"id":"l-ol","mono":"OL","title":"Outlook","url":"https://outlook.live.com","desc":"Posta e calendario Microsoft","tags":["email","microsoft"]},{"id":"l-wa","mono":"WA","title":"WhatsApp Web","url":"https://web.whatsapp.com","desc":"Messaggistica istantanea da desktop","tags":["chat","messaggi"]},{"id":"l-tg","mono":"TG","title":"Telegram Web","url":"https://web.telegram.org","desc":"Canali, gruppi e chat cloud","tags":["chat","messaggi"]},{"id":"l-mp","mono":"MP","title":"Google Maps","url":"https://maps.google.com","desc":"Mappe, itinerari e luoghi salvati","tags":["mappe","navigazione"]},{"id":"l-tr","mono":"TR","title":"DeepL Traduttore","url":"https://www.deepl.com/translator","desc":"Traduzione istantanea multilingua","tags":["traduzione","lingue"]}]},{"id":"cat-produttivita","title":"Produttività & Note","color":"#34d399","links":[{"id":"l-no","mono":"NO","title":"Notion","url":"https://www.notion.so","desc":"Spazio di lavoro, note e database","tags":["note","wiki","progetti"]},{"id":"l-td","mono":"TD","title":"Todoist","url":"https://app.todoist.com","desc":"Gestione attività e scadenze giornaliere","tags":["task","todo","liste"]},{"id":"l-tr2","mono":"TL","title":"Trello","url":"https://trello.com","desc":"Bacheche Kanban per progetti e flussi","tags":["kanban","progetti"]},{"id":"l-mi","mono":"MI","title":"Miro","url":"https://miro.com","desc":"Lavagna collaborativa e mappe mentali","tags":["lavagna","schemi"]},{"id":"l-ex","mono":"EX","title":"Excalidraw","url":"https://excalidraw.com","desc":"Diagrammi rapidi a mano libera","tags":["disegno","diagrammi"]},{"id":"l-kp","mono":"KP","title":"Google Keep","url":"https://keep.google.com","desc":"Appunti rapidi e liste della spesa","tags":["note","promemoria"]},{"id":"l-wt","mono":"WT","title":"WeTransfer","url":"https://wetransfer.com","desc":"Invio rapido di file di grandi dimensioni","tags":["file","invio"]},{"id":"l-il","mono":"IP","title":"iLovePDF","url":"https://www.ilovepdf.com/it","desc":"Unisci, comprimi e converti PDF","tags":["pdf","documenti"]}]},{"id":"cat-ai","title":"Intelligenza Artificiale","color":"#a78bfa","links":[{"id":"l-ge","mono":"GE","title":"Google Gemini","url":"https://gemini.google.com","desc":"Assistente AI Google per ricerca e scrittura","tags":["ai","google","chat"],"pinned":true},{"id":"l-cg","mono":"CG","title":"ChatGPT","url":"https://chatgpt.com","desc":"Modello conversazionale OpenAI","tags":["ai","openai"]},{"id":"l-cl","mono":"CL","title":"Claude","url":"https://claude.ai","desc":"Assistente Anthropic per analisi e testi","tags":["ai","anthropic"]},{"id":"l-px","mono":"PX","title":"Perplexity","url":"https://www.perplexity.ai","desc":"Motore di risposta con fonti verificate","tags":["ai","ricerca","fonti"]},{"id":"l-nl","mono":"NL","title":"NotebookLM","url":"https://notebooklm.google.com","desc":"Sintesi e studio su documenti personali","tags":["ai","studio","documenti"]},{"id":"l-hf","mono":"HF","title":"Hugging Face","url":"https://huggingface.co","desc":"Modelli open-source e dataset AI","tags":["ai","modelli"]},{"id":"l-ms","mono":"MS","title":"Mistral Le Chat","url":"https://chat.mistral.ai","desc":"Assistente AI europeo veloce","tags":["ai","mistral"]}]},{"id":"cat-sviluppo","title":"Sviluppo & Cloud","color":"#f59e0b","links":[{"id":"l-gh","mono":"GH","title":"GitHub","url":"https://github.com","desc":"Repository Git, progetti e GitHub Pages","tags":["git","codice","hosting"]},{"id":"l-cf","mono":"CF","title":"Cloudflare","url":"https://dash.cloudflare.com","desc":"DNS, domini, CDN e Cloudflare Pages","tags":["dns","hosting","rete"]},{"id":"l-nt","mono":"NT","title":"Netlify","url":"https://app.netlify.com","desc":"Deploy istantaneo di siti statici","tags":["hosting","deploy"]},{"id":"l-vc","mono":"VC","title":"Vercel","url":"https://vercel.com/dashboard","desc":"Piattaforma frontend e preview","tags":["hosting","web"]},{"id":"l-md","mono":"MD","title":"MDN Web Docs","url":"https://developer.mozilla.org","desc":"Documentazione ufficiale HTML, CSS e JS","tags":["docs","web","javascript"]},{"id":"l-ci","mono":"CI","title":"Can I Use","url":"https://caniuse.com","desc":"Compatibilità browser per API web","tags":["css","browser"]},{"id":"l-rj","mono":"RJ","title":"Regex101","url":"https://regex101.com","desc":"Test e debug di espressioni regolari","tags":["regex","strumenti"]},{"id":"l-jf","mono":"JF","title":"JSON Formatter","url":"https://jsonformatter.curiousconcept.com","desc":"Validazione e formattazione JSON","tags":["json","dati"]}]},{"id":"cat-notizie","title":"Notizie & Approfondimenti","color":"#f43f5e","links":[{"id":"l-an","mono":"AN","title":"ANSA","url":"https://www.ansa.it","desc":"Agenzia di stampa nazionale e internazionale","tags":["news","italia"]},{"id":"l-po","mono":"PO","title":"Il Post","url":"https://www.ilpost.it","desc":"Quotidiano online, spiegazioni e podcast","tags":["news","approfondimenti"]},{"id":"l-s2","mono":"S2","title":"Il Sole 24 Ore","url":"https://www.ilsole24ore.com","desc":"Economia, finanza e normativa","tags":["economia","finanza"]},{"id":"l-hn","mono":"HN","title":"Hacker News","url":"https://news.ycombinator.com","desc":"Notizie su tecnologia, startup e software","tags":["tech","startup"]},{"id":"l-av","mono":"AV","title":"The Verge","url":"https://www.theverge.com","desc":"Tecnologia, scienza e cultura digitale","tags":["tech","gadget"]},{"id":"l-ar","mono":"AR","title":"Ars Technica","url":"https://arstechnica.com","desc":"Analisi approfondite su informatica e scienza","tags":["tech","scienza"]},{"id":"l-wi","mono":"WI","title":"Wikipedia","url":"https://it.wikipedia.org","desc":"Enciclopedia libera multilingua","tags":["enciclopedia","ricerca"]}]},{"id":"cat-servizi","title":"Servizi & Utility","color":"#06b6d4","links":[{"id":"l-sp","mono":"SP","title":"Speedtest","url":"https://www.speedtest.net","desc":"Misurazione velocità connessione internet","tags":["rete","velocità"]},{"id":"l-io","mono":"IO","title":"App IO / Servizi PA","url":"https://io.italia.it","desc":"Servizi pubblici digitali e notifiche","tags":["pa","spid"]},{"id":"l-pi","mono":"PI","title":"Poste Italiane","url":"https://www.poste.it","desc":"Spedizioni, tracciamento e servizi postali","tags":["pacchi","posta"]},{"id":"l-am","mono":"AM","title":"Amazon","url":"https://www.amazon.it","desc":"Acquisti online e tracciamento ordini","tags":["shopping","ordini"]},{"id":"l-me","mono":"ME","title":"3B Meteo","url":"https://www.3bmeteo.com","desc":"Previsioni meteo dettagliate","tags":["meteo","tempo"]},{"id":"l-tn","mono":"TN","title":"Trenitalia","url":"https://www.trenitalia.com","desc":"Orari, biglietti e stato treni in tempo reale","tags":["treni","viaggi"]},{"id":"l-it","mono":"IT","title":"Italo Treno","url":"https://www.italotreno.it","desc":"Alta velocità e gestione prenotazioni","tags":["treni","viaggi"]}]},{"id":"cat-design","title":"Design & Media","color":"#ec4899","links":[{"id":"l-fg","mono":"FG","title":"Figma","url":"https://www.figma.com","desc":"Progettazione interfacce e prototipi","tags":["ui","ux","grafica"]},{"id":"l-cv","mono":"CV","title":"Canva","url":"https://www.canva.com","desc":"Grafica rapida, presentazioni e social","tags":["grafica","presentazioni"]},{"id":"l-un","mono":"UN","title":"Unsplash","url":"https://unsplash.com","desc":"Fotografie ad alta risoluzione gratuite","tags":["foto","immagini"]},{"id":"l-hi","mono":"HI","title":"Heroicons","url":"https://heroicons.com","desc":"Icone SVG pulite per interfacce web","tags":["icone","svg"]},{"id":"l-gf","mono":"GF","title":"Google Fonts","url":"https://fonts.google.com","desc":"Catalogo font web open-source","tags":["font","tipografia"]},{"id":"l-yt","mono":"YT","title":"YouTube","url":"https://www.youtube.com","desc":"Video, tutorial e canali iscritti","tags":["video","tutorial"]},{"id":"l-sf","mono":"SF","title":"Spotify Web","url":"https://open.spotify.com","desc":"Musica e podcast in streaming","tags":["musica","podcast"]}]},{"id":"cat-finanza","title":"Finanza & Strumenti","color":"#10b981","links":[{"id":"l-pp","mono":"PP","title":"PayPal","url":"https://www.paypal.com","desc":"Pagamenti digitali e gestione transazioni","tags":["pagamenti","conto"]},{"id":"l-rv","mono":"RV","title":"Revolut","url":"https://app.revolut.com","desc":"Conto multivaluta e carte virtuali","tags":["banca","carte"]},{"id":"l-yf","mono":"YF","title":"Yahoo Finanza","url":"https://it.finance.yahoo.com","desc":"Quotazioni, indici e portafogli","tags":["borsa","mercati"]},{"id":"l-jg","mono":"JG","title":"JustETF","url":"https://www.justetf.com/it","desc":"Ricerca e confronto ETF europei","tags":["etf","investimenti"]},{"id":"l-xe","mono":"XE","title":"XE Convertitore","url":"https://www.xe.com/it/currencyconverter/","desc":"Tassi di cambio valute in tempo reale","tags":["valute","cambio"]}]}]},{"id":"ws-lavoro","name":"Lavoro","color":"#34d399","categories":[{"id":"cat-work-comunicazione","title":"Comunicazione & Riunioni","color":"#38bdf8","links":[{"id":"wl-gm","mono":"GM","title":"Posta Aziendale","url":"https://mail.google.com","desc":"Casella email di lavoro","tags":["email","posta"],"pinned":true},{"id":"wl-mt","mono":"MT","title":"Google Meet","url":"https://meet.google.com","desc":"Videoconferenze e call di team","tags":["call","riunioni"]},{"id":"wl-zm","mono":"ZM","title":"Zoom","url":"https://app.zoom.us","desc":"Riunioni con clienti e webinar","tags":["call","video"]},{"id":"wl-sl","mono":"SL","title":"Slack","url":"https://app.slack.com","desc":"Canali operativi e messaggistica team","tags":["chat","team"]},{"id":"wl-tm","mono":"TM","title":"Microsoft Teams","url":"https://teams.microsoft.com","desc":"Collaborazione e riunioni aziendali","tags":["chat","microsoft"]}]},{"id":"cat-work-progetti","title":"Progetti & Documenti","color":"#34d399","links":[{"id":"wl-no","mono":"NO","title":"Notion Workspace","url":"https://www.notion.so","desc":"Documentazione interna e procedure","tags":["wiki","docs"]},{"id":"wl-jr","mono":"JR","title":"Jira","url":"https://id.atlassian.com","desc":"Tracciamento attività e sprint","tags":["task","agile"]},{"id":"wl-gd","mono":"GD","title":"Drive Condiviso","url":"https://drive.google.com","desc":"Cartelle di progetto e fogli condivisi","tags":["cloud","file"]},{"id":"wl-gh","mono":"GH","title":"GitHub Organizzazione","url":"https://github.com","desc":"Codice sorgente e pull request","tags":["git","repository"]}]},{"id":"cat-work-ai","title":"AI & Ricerca Operativa","color":"#a78bfa","links":[{"id":"wl-ge","mono":"GE","title":"Gemini","url":"https://gemini.google.com","desc":"Analisi documenti, bozze e sintesi","tags":["ai","ricerca"]},{"id":"wl-cl","mono":"CL","title":"Claude","url":"https://claude.ai","desc":"Revisione testi e programmazione","tags":["ai","codice"]},{"id":"wl-px","mono":"PX","title":"Perplexity","url":"https://www.perplexity.ai","desc":"Ricerche rapide con fonti citate","tags":["ai","fonti"]}]},{"id":"cat-work-amministrazione","title":"Amministrazione & Fisco","color":"#f59e0b","links":[{"id":"wl-ae","mono":"AE","title":"Agenzia delle Entrate","url":"https://www.agenziaentrate.gov.it","desc":"Cassetto fiscale e fatturazione","tags":["fisco","fatture"]},{"id":"wl-in","mono":"IN","title":"INPS","url":"https://www.inps.it","desc":"Posizione previdenziale e servizi","tags":["previdenza","pa"]},{"id":"wl-li","mono":"LI","title":"LinkedIn","url":"https://www.linkedin.com","desc":"Rete professionale e contatti","tags":["rete","lavoro"]}]}]}]}];
+    const EMBEDDED_VERSION_BACKUPS = [{"id":"bk-1796257255137-f5at","version":"v3.0","createdAt":"03/12/2026, 01:19","savedAt":"03/12/2026, 01:20","reason":"Upload nuova versione (index.html)","workspacesCount":2,"linksCount":72,"activeWorkspaceId":"ws-personale","theme":"dark-slate","workspaces":[{"id":"ws-personale","name":"Personale","color":"#38bdf8","categories":[{"id":"cat-quotidiano","title":"Quotidiano & Posta","color":"#38bdf8","links":[{"id":"l-gm","mono":"GM","title":"Gmail","url":"https://mail.google.com","desc":"Posta elettronica personale Google","tags":["email","posta","google"],"pinned":true},{"id":"l-gc","mono":"GC","title":"Google Calendar","url":"https://calendar.google.com","desc":"Agenda, appuntamenti e promemoria","tags":["calendario","agenda"]},{"id":"l-gd","mono":"GD","title":"Google Drive","url":"https://drive.google.com","desc":"Archivio cloud e documenti condivisi","tags":["cloud","file","documenti"]},{"id":"l-ol","mono":"OL","title":"Outlook","url":"https://outlook.live.com","desc":"Posta e calendario Microsoft","tags":["email","microsoft"]},{"id":"l-wa","mono":"WA","title":"WhatsApp Web","url":"https://web.whatsapp.com","desc":"Messaggistica istantanea da desktop","tags":["chat","messaggi"]},{"id":"l-tg","mono":"TG","title":"Telegram Web","url":"https://web.telegram.org","desc":"Canali, gruppi e chat cloud","tags":["chat","messaggi"]},{"id":"l-mp","mono":"MP","title":"Google Maps","url":"https://maps.google.com","desc":"Mappe, itinerari e luoghi salvati","tags":["mappe","navigazione"]},{"id":"l-tr","mono":"TR","title":"DeepL Traduttore","url":"https://www.deepl.com/translator","desc":"Traduzione istantanea multilingua","tags":["traduzione","lingue"]}]},{"id":"cat-produttivita","title":"Produttività & Note","color":"#34d399","links":[{"id":"l-no","mono":"NO","title":"Notion","url":"https://www.notion.so","desc":"Spazio di lavoro, note e database","tags":["note","wiki","progetti"]},{"id":"l-td","mono":"TD","title":"Todoist","url":"https://app.todoist.com","desc":"Gestione attività e scadenze giornaliere","tags":["task","todo","liste"]},{"id":"l-tr2","mono":"TL","title":"Trello","url":"https://trello.com","desc":"Bacheche Kanban per progetti e flussi","tags":["kanban","progetti"]},{"id":"l-mi","mono":"MI","title":"Miro","url":"https://miro.com","desc":"Lavagna collaborativa e mappe mentali","tags":["lavagna","schemi"]},{"id":"l-ex","mono":"EX","title":"Excalidraw","url":"https://excalidraw.com","desc":"Diagrammi rapidi a mano libera","tags":["disegno","diagrammi"]},{"id":"l-kp","mono":"KP","title":"Google Keep","url":"https://keep.google.com","desc":"Appunti rapidi e liste della spesa","tags":["note","promemoria"]},{"id":"l-wt","mono":"WT","title":"WeTransfer","url":"https://wetransfer.com","desc":"Invio rapido di file di grandi dimensioni","tags":["file","invio"]},{"id":"l-il","mono":"IP","title":"iLovePDF","url":"https://www.ilovepdf.com/it","desc":"Unisci, comprimi e converti PDF","tags":["pdf","documenti"]}]},{"id":"cat-ai","title":"Intelligenza Artificiale","color":"#a78bfa","links":[{"id":"l-ge","mono":"GE","title":"Google Gemini","url":"https://gemini.google.com","desc":"Assistente AI Google per ricerca e scrittura","tags":["ai","google","chat"],"pinned":true},{"id":"l-cg","mono":"CG","title":"ChatGPT","url":"https://chatgpt.com","desc":"Modello conversazionale OpenAI","tags":["ai","openai"]},{"id":"l-cl","mono":"CL","title":"Claude","url":"https://claude.ai","desc":"Assistente Anthropic per analisi e testi","tags":["ai","anthropic"]},{"id":"l-px","mono":"PX","title":"Perplexity","url":"https://www.perplexity.ai","desc":"Motore di risposta con fonti verificate","tags":["ai","ricerca","fonti"]},{"id":"l-nl","mono":"NL","title":"NotebookLM","url":"https://notebooklm.google.com","desc":"Sintesi e studio su documenti personali","tags":["ai","studio","documenti"]},{"id":"l-hf","mono":"HF","title":"Hugging Face","url":"https://huggingface.co","desc":"Modelli open-source e dataset AI","tags":["ai","modelli"]},{"id":"l-ms","mono":"MS","title":"Mistral Le Chat","url":"https://chat.mistral.ai","desc":"Assistente AI europeo veloce","tags":["ai","mistral"]}]},{"id":"cat-sviluppo","title":"Sviluppo & Cloud","color":"#f59e0b","links":[{"id":"l-gh","mono":"GH","title":"GitHub","url":"https://github.com","desc":"Repository Git, progetti e GitHub Pages","tags":["git","codice","hosting"]},{"id":"l-cf","mono":"CF","title":"Cloudflare","url":"https://dash.cloudflare.com","desc":"DNS, domini, CDN e Cloudflare Pages","tags":["dns","hosting","rete"]},{"id":"l-nt","mono":"NT","title":"Netlify","url":"https://app.netlify.com","desc":"Deploy istantaneo di siti statici","tags":["hosting","deploy"]},{"id":"l-vc","mono":"VC","title":"Vercel","url":"https://vercel.com/dashboard","desc":"Piattaforma frontend e preview","tags":["hosting","web"]},{"id":"l-md","mono":"MD","title":"MDN Web Docs","url":"https://developer.mozilla.org","desc":"Documentazione ufficiale HTML, CSS e JS","tags":["docs","web","javascript"]},{"id":"l-ci","mono":"CI","title":"Can I Use","url":"https://caniuse.com","desc":"Compatibilità browser per API web","tags":["css","browser"]},{"id":"l-rj","mono":"RJ","title":"Regex101","url":"https://regex101.com","desc":"Test e debug di espressioni regolari","tags":["regex","strumenti"]},{"id":"l-jf","mono":"JF","title":"JSON Formatter","url":"https://jsonformatter.curiousconcept.com","desc":"Validazione e formattazione JSON","tags":["json","dati"]}]},{"id":"cat-notizie","title":"Notizie & Approfondimenti","color":"#f43f5e","links":[{"id":"l-an","mono":"AN","title":"ANSA","url":"https://www.ansa.it","desc":"Agenzia di stampa nazionale e internazionale","tags":["news","italia"]},{"id":"l-po","mono":"PO","title":"Il Post","url":"https://www.ilpost.it","desc":"Quotidiano online, spiegazioni e podcast","tags":["news","approfondimenti"]},{"id":"l-s2","mono":"S2","title":"Il Sole 24 Ore","url":"https://www.ilsole24ore.com","desc":"Economia, finanza e normativa","tags":["economia","finanza"]},{"id":"l-hn","mono":"HN","title":"Hacker News","url":"https://news.ycombinator.com","desc":"Notizie su tecnologia, startup e software","tags":["tech","startup"]},{"id":"l-av","mono":"AV","title":"The Verge","url":"https://www.theverge.com","desc":"Tecnologia, scienza e cultura digitale","tags":["tech","gadget"]},{"id":"l-ar","mono":"AR","title":"Ars Technica","url":"https://arstechnica.com","desc":"Analisi approfondite su informatica e scienza","tags":["tech","scienza"]},{"id":"l-wi","mono":"WI","title":"Wikipedia","url":"https://it.wikipedia.org","desc":"Enciclopedia libera multilingua","tags":["enciclopedia","ricerca"]}]},{"id":"cat-servizi","title":"Servizi & Utility","color":"#06b6d4","links":[{"id":"l-sp","mono":"SP","title":"Speedtest","url":"https://www.speedtest.net","desc":"Misurazione velocità connessione internet","tags":["rete","velocità"]},{"id":"l-io","mono":"IO","title":"App IO / Servizi PA","url":"https://io.italia.it","desc":"Servizi pubblici digitali e notifiche","tags":["pa","spid"]},{"id":"l-pi","mono":"PI","title":"Poste Italiane","url":"https://www.poste.it","desc":"Spedizioni, tracciamento e servizi postali","tags":["pacchi","posta"]},{"id":"l-am","mono":"AM","title":"Amazon","url":"https://www.amazon.it","desc":"Acquisti online e tracciamento ordini","tags":["shopping","ordini"]},{"id":"l-me","mono":"ME","title":"3B Meteo","url":"https://www.3bmeteo.com","desc":"Previsioni meteo dettagliate","tags":["meteo","tempo"]},{"id":"l-tn","mono":"TN","title":"Trenitalia","url":"https://www.trenitalia.com","desc":"Orari, biglietti e stato treni in tempo reale","tags":["treni","viaggi"]},{"id":"l-it","mono":"IT","title":"Italo Treno","url":"https://www.italotreno.it","desc":"Alta velocità e gestione prenotazioni","tags":["treni","viaggi"]}]},{"id":"cat-design","title":"Design & Media","color":"#ec4899","links":[{"id":"l-fg","mono":"FG","title":"Figma","url":"https://www.figma.com","desc":"Progettazione interfacce e prototipi","tags":["ui","ux","grafica"]},{"id":"l-cv","mono":"CV","title":"Canva","url":"https://www.canva.com","desc":"Grafica rapida, presentazioni e social","tags":["grafica","presentazioni"]},{"id":"l-un","mono":"UN","title":"Unsplash","url":"https://unsplash.com","desc":"Fotografie ad alta risoluzione gratuite","tags":["foto","immagini"]},{"id":"l-hi","mono":"HI","title":"Heroicons","url":"https://heroicons.com","desc":"Icone SVG pulite per interfacce web","tags":["icone","svg"]},{"id":"l-gf","mono":"GF","title":"Google Fonts","url":"https://fonts.google.com","desc":"Catalogo font web open-source","tags":["font","tipografia"]},{"id":"l-yt","mono":"YT","title":"YouTube","url":"https://www.youtube.com","desc":"Video, tutorial e canali iscritti","tags":["video","tutorial"]},{"id":"l-sf","mono":"SF","title":"Spotify Web","url":"https://open.spotify.com","desc":"Musica e podcast in streaming","tags":["musica","podcast"]}]},{"id":"cat-finanza","title":"Finanza & Strumenti","color":"#10b981","links":[{"id":"l-pp","mono":"PP","title":"PayPal","url":"https://www.paypal.com","desc":"Pagamenti digitali e gestione transazioni","tags":["pagamenti","conto"]},{"id":"l-rv","mono":"RV","title":"Revolut","url":"https://app.revolut.com","desc":"Conto multivaluta e carte virtuali","tags":["banca","carte"]},{"id":"l-yf","mono":"YF","title":"Yahoo Finanza","url":"https://it.finance.yahoo.com","desc":"Quotazioni, indici e portafogli","tags":["borsa","mercati"]},{"id":"l-jg","mono":"JG","title":"JustETF","url":"https://www.justetf.com/it","desc":"Ricerca e confronto ETF europei","tags":["etf","investimenti"]},{"id":"l-xe","mono":"XE","title":"XE Convertitore","url":"https://www.xe.com/it/currencyconverter/","desc":"Tassi di cambio valute in tempo reale","tags":["valute","cambio"]}]}]},{"id":"ws-lavoro","name":"Lavoro","color":"#34d399","categories":[{"id":"cat-work-comunicazione","title":"Comunicazione & Riunioni","color":"#38bdf8","links":[{"id":"wl-gm","mono":"GM","title":"Posta Aziendale","url":"https://mail.google.com","desc":"Casella email di lavoro","tags":["email","posta"],"pinned":true},{"id":"wl-mt","mono":"MT","title":"Google Meet","url":"https://meet.google.com","desc":"Videoconferenze e call di team","tags":["call","riunioni"]},{"id":"wl-zm","mono":"ZM","title":"Zoom","url":"https://app.zoom.us","desc":"Riunioni con clienti e webinar","tags":["call","video"]},{"id":"wl-sl","mono":"SL","title":"Slack","url":"https://app.slack.com","desc":"Canali operativi e messaggistica team","tags":["chat","team"]},{"id":"wl-tm","mono":"TM","title":"Microsoft Teams","url":"https://teams.microsoft.com","desc":"Collaborazione e riunioni aziendali","tags":["chat","microsoft"]}]},{"id":"cat-work-progetti","title":"Progetti & Documenti","color":"#34d399","links":[{"id":"wl-no","mono":"NO","title":"Notion Workspace","url":"https://www.notion.so","desc":"Documentazione interna e procedure","tags":["wiki","docs"]},{"id":"wl-jr","mono":"JR","title":"Jira","url":"https://id.atlassian.com","desc":"Tracciamento attività e sprint","tags":["task","agile"]},{"id":"wl-gd","mono":"GD","title":"Drive Condiviso","url":"https://drive.google.com","desc":"Cartelle di progetto e fogli condivisi","tags":["cloud","file"]},{"id":"wl-gh","mono":"GH","title":"GitHub Organizzazione","url":"https://github.com","desc":"Codice sorgente e pull request","tags":["git","repository"]}]},{"id":"cat-work-ai","title":"AI & Ricerca Operativa","color":"#a78bfa","links":[{"id":"wl-ge","mono":"GE","title":"Gemini","url":"https://gemini.google.com","desc":"Analisi documenti, bozze e sintesi","tags":["ai","ricerca"]},{"id":"wl-cl","mono":"CL","title":"Claude","url":"https://claude.ai","desc":"Revisione testi e programmazione","tags":["ai","codice"]},{"id":"wl-px","mono":"PX","title":"Perplexity","url":"https://www.perplexity.ai","desc":"Ricerche rapide con fonti citate","tags":["ai","fonti"]}]},{"id":"cat-work-amministrazione","title":"Amministrazione & Fisco","color":"#f59e0b","links":[{"id":"wl-ae","mono":"AE","title":"Agenzia delle Entrate","url":"https://www.agenziaentrate.gov.it","desc":"Cassetto fiscale e fatturazione","tags":["fisco","fatture"]},{"id":"wl-in","mono":"IN","title":"INPS","url":"https://www.inps.it","desc":"Posizione previdenziale e servizi","tags":["previdenza","pa"]},{"id":"wl-li","mono":"LI","title":"LinkedIn","url":"https://www.linkedin.com","desc":"Rete professionale e contatti","tags":["rete","lavoro"]}]}]}]},{"id":"bk-1796257179338-prxw","version":"v2.0","createdAt":"03/12/2026, 01:18","savedAt":"03/12/2026, 01:19","reason":"Upload nuova versione (raccolta_link_1.html)","workspacesCount":2,"linksCount":72,"activeWorkspaceId":"ws-personale","theme":"dark-slate","workspaces":[{"id":"ws-personale","name":"Personale","color":"#38bdf8","categories":[{"id":"cat-quotidiano","title":"Quotidiano & Posta","color":"#38bdf8","links":[{"id":"l-gm","mono":"GM","title":"Gmail","url":"https://mail.google.com","desc":"Posta elettronica personale Google","tags":["email","posta","google"],"pinned":true},{"id":"l-gc","mono":"GC","title":"Google Calendar","url":"https://calendar.google.com","desc":"Agenda, appuntamenti e promemoria","tags":["calendario","agenda"]},{"id":"l-gd","mono":"GD","title":"Google Drive","url":"https://drive.google.com","desc":"Archivio cloud e documenti condivisi","tags":["cloud","file","documenti"]},{"id":"l-ol","mono":"OL","title":"Outlook","url":"https://outlook.live.com","desc":"Posta e calendario Microsoft","tags":["email","microsoft"]},{"id":"l-wa","mono":"WA","title":"WhatsApp Web","url":"https://web.whatsapp.com","desc":"Messaggistica istantanea da desktop","tags":["chat","messaggi"]},{"id":"l-tg","mono":"TG","title":"Telegram Web","url":"https://web.telegram.org","desc":"Canali, gruppi e chat cloud","tags":["chat","messaggi"]},{"id":"l-mp","mono":"MP","title":"Google Maps","url":"https://maps.google.com","desc":"Mappe, itinerari e luoghi salvati","tags":["mappe","navigazione"]},{"id":"l-tr","mono":"TR","title":"DeepL Traduttore","url":"https://www.deepl.com/translator","desc":"Traduzione istantanea multilingua","tags":["traduzione","lingue"]}]},{"id":"cat-produttivita","title":"Produttività & Note","color":"#34d399","links":[{"id":"l-no","mono":"NO","title":"Notion","url":"https://www.notion.so","desc":"Spazio di lavoro, note e database","tags":["note","wiki","progetti"]},{"id":"l-td","mono":"TD","title":"Todoist","url":"https://app.todoist.com","desc":"Gestione attività e scadenze giornaliere","tags":["task","todo","liste"]},{"id":"l-tr2","mono":"TL","title":"Trello","url":"https://trello.com","desc":"Bacheche Kanban per progetti e flussi","tags":["kanban","progetti"]},{"id":"l-mi","mono":"MI","title":"Miro","url":"https://miro.com","desc":"Lavagna collaborativa e mappe mentali","tags":["lavagna","schemi"]},{"id":"l-ex","mono":"EX","title":"Excalidraw","url":"https://excalidraw.com","desc":"Diagrammi rapidi a mano libera","tags":["disegno","diagrammi"]},{"id":"l-kp","mono":"KP","title":"Google Keep","url":"https://keep.google.com","desc":"Appunti rapidi e liste della spesa","tags":["note","promemoria"]},{"id":"l-wt","mono":"WT","title":"WeTransfer","url":"https://wetransfer.com","desc":"Invio rapido di file di grandi dimensioni","tags":["file","invio"]},{"id":"l-il","mono":"IP","title":"iLovePDF","url":"https://www.ilovepdf.com/it","desc":"Unisci, comprimi e converti PDF","tags":["pdf","documenti"]}]},{"id":"cat-ai","title":"Intelligenza Artificiale","color":"#a78bfa","links":[{"id":"l-ge","mono":"GE","title":"Google Gemini","url":"https://gemini.google.com","desc":"Assistente AI Google per ricerca e scrittura","tags":["ai","google","chat"],"pinned":true},{"id":"l-cg","mono":"CG","title":"ChatGPT","url":"https://chatgpt.com","desc":"Modello conversazionale OpenAI","tags":["ai","openai"]},{"id":"l-cl","mono":"CL","title":"Claude","url":"https://claude.ai","desc":"Assistente Anthropic per analisi e testi","tags":["ai","anthropic"]},{"id":"l-px","mono":"PX","title":"Perplexity","url":"https://www.perplexity.ai","desc":"Motore di risposta con fonti verificate","tags":["ai","ricerca","fonti"]},{"id":"l-nl","mono":"NL","title":"NotebookLM","url":"https://notebooklm.google.com","desc":"Sintesi e studio su documenti personali","tags":["ai","studio","documenti"]},{"id":"l-hf","mono":"HF","title":"Hugging Face","url":"https://huggingface.co","desc":"Modelli open-source e dataset AI","tags":["ai","modelli"]},{"id":"l-ms","mono":"MS","title":"Mistral Le Chat","url":"https://chat.mistral.ai","desc":"Assistente AI europeo veloce","tags":["ai","mistral"]}]},{"id":"cat-sviluppo","title":"Sviluppo & Cloud","color":"#f59e0b","links":[{"id":"l-gh","mono":"GH","title":"GitHub","url":"https://github.com","desc":"Repository Git, progetti e GitHub Pages","tags":["git","codice","hosting"]},{"id":"l-cf","mono":"CF","title":"Cloudflare","url":"https://dash.cloudflare.com","desc":"DNS, domini, CDN e Cloudflare Pages","tags":["dns","hosting","rete"]},{"id":"l-nt","mono":"NT","title":"Netlify","url":"https://app.netlify.com","desc":"Deploy istantaneo di siti statici","tags":["hosting","deploy"]},{"id":"l-vc","mono":"VC","title":"Vercel","url":"https://vercel.com/dashboard","desc":"Piattaforma frontend e preview","tags":["hosting","web"]},{"id":"l-md","mono":"MD","title":"MDN Web Docs","url":"https://developer.mozilla.org","desc":"Documentazione ufficiale HTML, CSS e JS","tags":["docs","web","javascript"]},{"id":"l-ci","mono":"CI","title":"Can I Use","url":"https://caniuse.com","desc":"Compatibilità browser per API web","tags":["css","browser"]},{"id":"l-rj","mono":"RJ","title":"Regex101","url":"https://regex101.com","desc":"Test e debug di espressioni regolari","tags":["regex","strumenti"]},{"id":"l-jf","mono":"JF","title":"JSON Formatter","url":"https://jsonformatter.curiousconcept.com","desc":"Validazione e formattazione JSON","tags":["json","dati"]}]},{"id":"cat-notizie","title":"Notizie & Approfondimenti","color":"#f43f5e","links":[{"id":"l-an","mono":"AN","title":"ANSA","url":"https://www.ansa.it","desc":"Agenzia di stampa nazionale e internazionale","tags":["news","italia"]},{"id":"l-po","mono":"PO","title":"Il Post","url":"https://www.ilpost.it","desc":"Quotidiano online, spiegazioni e podcast","tags":["news","approfondimenti"]},{"id":"l-s2","mono":"S2","title":"Il Sole 24 Ore","url":"https://www.ilsole24ore.com","desc":"Economia, finanza e normativa","tags":["economia","finanza"]},{"id":"l-hn","mono":"HN","title":"Hacker News","url":"https://news.ycombinator.com","desc":"Notizie su tecnologia, startup e software","tags":["tech","startup"]},{"id":"l-av","mono":"AV","title":"The Verge","url":"https://www.theverge.com","desc":"Tecnologia, scienza e cultura digitale","tags":["tech","gadget"]},{"id":"l-ar","mono":"AR","title":"Ars Technica","url":"https://arstechnica.com","desc":"Analisi approfondite su informatica e scienza","tags":["tech","scienza"]},{"id":"l-wi","mono":"WI","title":"Wikipedia","url":"https://it.wikipedia.org","desc":"Enciclopedia libera multilingua","tags":["enciclopedia","ricerca"]}]},{"id":"cat-servizi","title":"Servizi & Utility","color":"#06b6d4","links":[{"id":"l-sp","mono":"SP","title":"Speedtest","url":"https://www.speedtest.net","desc":"Misurazione velocità connessione internet","tags":["rete","velocità"]},{"id":"l-io","mono":"IO","title":"App IO / Servizi PA","url":"https://io.italia.it","desc":"Servizi pubblici digitali e notifiche","tags":["pa","spid"]},{"id":"l-pi","mono":"PI","title":"Poste Italiane","url":"https://www.poste.it","desc":"Spedizioni, tracciamento e servizi postali","tags":["pacchi","posta"]},{"id":"l-am","mono":"AM","title":"Amazon","url":"https://www.amazon.it","desc":"Acquisti online e tracciamento ordini","tags":["shopping","ordini"]},{"id":"l-me","mono":"ME","title":"3B Meteo","url":"https://www.3bmeteo.com","desc":"Previsioni meteo dettagliate","tags":["meteo","tempo"]},{"id":"l-tn","mono":"TN","title":"Trenitalia","url":"https://www.trenitalia.com","desc":"Orari, biglietti e stato treni in tempo reale","tags":["treni","viaggi"]},{"id":"l-it","mono":"IT","title":"Italo Treno","url":"https://www.italotreno.it","desc":"Alta velocità e gestione prenotazioni","tags":["treni","viaggi"]}]},{"id":"cat-design","title":"Design & Media","color":"#ec4899","links":[{"id":"l-fg","mono":"FG","title":"Figma","url":"https://www.figma.com","desc":"Progettazione interfacce e prototipi","tags":["ui","ux","grafica"]},{"id":"l-cv","mono":"CV","title":"Canva","url":"https://www.canva.com","desc":"Grafica rapida, presentazioni e social","tags":["grafica","presentazioni"]},{"id":"l-un","mono":"UN","title":"Unsplash","url":"https://unsplash.com","desc":"Fotografie ad alta risoluzione gratuite","tags":["foto","immagini"]},{"id":"l-hi","mono":"HI","title":"Heroicons","url":"https://heroicons.com","desc":"Icone SVG pulite per interfacce web","tags":["icone","svg"]},{"id":"l-gf","mono":"GF","title":"Google Fonts","url":"https://fonts.google.com","desc":"Catalogo font web open-source","tags":["font","tipografia"]},{"id":"l-yt","mono":"YT","title":"YouTube","url":"https://www.youtube.com","desc":"Video, tutorial e canali iscritti","tags":["video","tutorial"]},{"id":"l-sf","mono":"SF","title":"Spotify Web","url":"https://open.spotify.com","desc":"Musica e podcast in streaming","tags":["musica","podcast"]}]},{"id":"cat-finanza","title":"Finanza & Strumenti","color":"#10b981","links":[{"id":"l-pp","mono":"PP","title":"PayPal","url":"https://www.paypal.com","desc":"Pagamenti digitali e gestione transazioni","tags":["pagamenti","conto"]},{"id":"l-rv","mono":"RV","title":"Revolut","url":"https://app.revolut.com","desc":"Conto multivaluta e carte virtuali","tags":["banca","carte"]},{"id":"l-yf","mono":"YF","title":"Yahoo Finanza","url":"https://it.finance.yahoo.com","desc":"Quotazioni, indici e portafogli","tags":["borsa","mercati"]},{"id":"l-jg","mono":"JG","title":"JustETF","url":"https://www.justetf.com/it","desc":"Ricerca e confronto ETF europei","tags":["etf","investimenti"]},{"id":"l-xe","mono":"XE","title":"XE Convertitore","url":"https://www.xe.com/it/currencyconverter/","desc":"Tassi di cambio valute in tempo reale","tags":["valute","cambio"]}]}]},{"id":"ws-lavoro","name":"Lavoro","color":"#34d399","categories":[{"id":"cat-work-comunicazione","title":"Comunicazione & Riunioni","color":"#38bdf8","links":[{"id":"wl-gm","mono":"GM","title":"Posta Aziendale","url":"https://mail.google.com","desc":"Casella email di lavoro","tags":["email","posta"],"pinned":true},{"id":"wl-mt","mono":"MT","title":"Google Meet","url":"https://meet.google.com","desc":"Videoconferenze e call di team","tags":["call","riunioni"]},{"id":"wl-zm","mono":"ZM","title":"Zoom","url":"https://app.zoom.us","desc":"Riunioni con clienti e webinar","tags":["call","video"]},{"id":"wl-sl","mono":"SL","title":"Slack","url":"https://app.slack.com","desc":"Canali operativi e messaggistica team","tags":["chat","team"]},{"id":"wl-tm","mono":"TM","title":"Microsoft Teams","url":"https://teams.microsoft.com","desc":"Collaborazione e riunioni aziendali","tags":["chat","microsoft"]}]},{"id":"cat-work-progetti","title":"Progetti & Documenti","color":"#34d399","links":[{"id":"wl-no","mono":"NO","title":"Notion Workspace","url":"https://www.notion.so","desc":"Documentazione interna e procedure","tags":["wiki","docs"]},{"id":"wl-jr","mono":"JR","title":"Jira","url":"https://id.atlassian.com","desc":"Tracciamento attività e sprint","tags":["task","agile"]},{"id":"wl-gd","mono":"GD","title":"Drive Condiviso","url":"https://drive.google.com","desc":"Cartelle di progetto e fogli condivisi","tags":["cloud","file"]},{"id":"wl-gh","mono":"GH","title":"GitHub Organizzazione","url":"https://github.com","desc":"Codice sorgente e pull request","tags":["git","repository"]}]},{"id":"cat-work-ai","title":"AI & Ricerca Operativa","color":"#a78bfa","links":[{"id":"wl-ge","mono":"GE","title":"Gemini","url":"https://gemini.google.com","desc":"Analisi documenti, bozze e sintesi","tags":["ai","ricerca"]},{"id":"wl-cl","mono":"CL","title":"Claude","url":"https://claude.ai","desc":"Revisione testi e programmazione","tags":["ai","codice"]},{"id":"wl-px","mono":"PX","title":"Perplexity","url":"https://www.perplexity.ai","desc":"Ricerche rapide con fonti citate","tags":["ai","fonti"]}]},{"id":"cat-work-amministrazione","title":"Amministrazione & Fisco","color":"#f59e0b","links":[{"id":"wl-ae","mono":"AE","title":"Agenzia delle Entrate","url":"https://www.agenziaentrate.gov.it","desc":"Cassetto fiscale e fatturazione","tags":["fisco","fatture"]},{"id":"wl-in","mono":"IN","title":"INPS","url":"https://www.inps.it","desc":"Posizione previdenziale e servizi","tags":["previdenza","pa"]},{"id":"wl-li","mono":"LI","title":"LinkedIn","url":"https://www.linkedin.com","desc":"Rete professionale e contatti","tags":["rete","lavoro"]}]}]}]},{"id":"bk-1796257129792-efwb","version":"v1.0","createdAt":"01/12/2026, 20:55","savedAt":"03/12/2026, 01:18","reason":"Upload nuova versione (raccolta_link_1.html)","workspacesCount":2,"linksCount":72,"activeWorkspaceId":"ws-personale","theme":"dark-slate","workspaces":[{"id":"ws-personale","name":"Personale","color":"#38bdf8","categories":[{"id":"cat-quotidiano","title":"Quotidiano & Posta","color":"#38bdf8","links":[{"id":"l-gm","mono":"GM","title":"Gmail","url":"https://mail.google.com","desc":"Posta elettronica personale Google","tags":["email","posta","google"],"pinned":true},{"id":"l-gc","mono":"GC","title":"Google Calendar","url":"https://calendar.google.com","desc":"Agenda, appuntamenti e promemoria","tags":["calendario","agenda"]},{"id":"l-gd","mono":"GD","title":"Google Drive","url":"https://drive.google.com","desc":"Archivio cloud e documenti condivisi","tags":["cloud","file","documenti"]},{"id":"l-ol","mono":"OL","title":"Outlook","url":"https://outlook.live.com","desc":"Posta e calendario Microsoft","tags":["email","microsoft"]},{"id":"l-wa","mono":"WA","title":"WhatsApp Web","url":"https://web.whatsapp.com","desc":"Messaggistica istantanea da desktop","tags":["chat","messaggi"]},{"id":"l-tg","mono":"TG","title":"Telegram Web","url":"https://web.telegram.org","desc":"Canali, gruppi e chat cloud","tags":["chat","messaggi"]},{"id":"l-mp","mono":"MP","title":"Google Maps","url":"https://maps.google.com","desc":"Mappe, itinerari e luoghi salvati","tags":["mappe","navigazione"]},{"id":"l-tr","mono":"TR","title":"DeepL Traduttore","url":"https://www.deepl.com/translator","desc":"Traduzione istantanea multilingua","tags":["traduzione","lingue"]}]},{"id":"cat-produttivita","title":"Produttività & Note","color":"#34d399","links":[{"id":"l-no","mono":"NO","title":"Notion","url":"https://www.notion.so","desc":"Spazio di lavoro, note e database","tags":["note","wiki","progetti"]},{"id":"l-td","mono":"TD","title":"Todoist","url":"https://app.todoist.com","desc":"Gestione attività e scadenze giornaliere","tags":["task","todo","liste"]},{"id":"l-tr2","mono":"TL","title":"Trello","url":"https://trello.com","desc":"Bacheche Kanban per progetti e flussi","tags":["kanban","progetti"]},{"id":"l-mi","mono":"MI","title":"Miro","url":"https://miro.com","desc":"Lavagna collaborativa e mappe mentali","tags":["lavagna","schemi"]},{"id":"l-ex","mono":"EX","title":"Excalidraw","url":"https://excalidraw.com","desc":"Diagrammi rapidi a mano libera","tags":["disegno","diagrammi"]},{"id":"l-kp","mono":"KP","title":"Google Keep","url":"https://keep.google.com","desc":"Appunti rapidi e liste della spesa","tags":["note","promemoria"]},{"id":"l-wt","mono":"WT","title":"WeTransfer","url":"https://wetransfer.com","desc":"Invio rapido di file di grandi dimensioni","tags":["file","invio"]},{"id":"l-il","mono":"IP","title":"iLovePDF","url":"https://www.ilovepdf.com/it","desc":"Unisci, comprimi e converti PDF","tags":["pdf","documenti"]}]},{"id":"cat-ai","title":"Intelligenza Artificiale","color":"#a78bfa","links":[{"id":"l-ge","mono":"GE","title":"Google Gemini","url":"https://gemini.google.com","desc":"Assistente AI Google per ricerca e scrittura","tags":["ai","google","chat"],"pinned":true},{"id":"l-cg","mono":"CG","title":"ChatGPT","url":"https://chatgpt.com","desc":"Modello conversazionale OpenAI","tags":["ai","openai"]},{"id":"l-cl","mono":"CL","title":"Claude","url":"https://claude.ai","desc":"Assistente Anthropic per analisi e testi","tags":["ai","anthropic"]},{"id":"l-px","mono":"PX","title":"Perplexity","url":"https://www.perplexity.ai","desc":"Motore di risposta con fonti verificate","tags":["ai","ricerca","fonti"]},{"id":"l-nl","mono":"NL","title":"NotebookLM","url":"https://notebooklm.google.com","desc":"Sintesi e studio su documenti personali","tags":["ai","studio","documenti"]},{"id":"l-hf","mono":"HF","title":"Hugging Face","url":"https://huggingface.co","desc":"Modelli open-source e dataset AI","tags":["ai","modelli"]},{"id":"l-ms","mono":"MS","title":"Mistral Le Chat","url":"https://chat.mistral.ai","desc":"Assistente AI europeo veloce","tags":["ai","mistral"]}]},{"id":"cat-sviluppo","title":"Sviluppo & Cloud","color":"#f59e0b","links":[{"id":"l-gh","mono":"GH","title":"GitHub","url":"https://github.com","desc":"Repository Git, progetti e GitHub Pages","tags":["git","codice","hosting"]},{"id":"l-cf","mono":"CF","title":"Cloudflare","url":"https://dash.cloudflare.com","desc":"DNS, domini, CDN e Cloudflare Pages","tags":["dns","hosting","rete"]},{"id":"l-nt","mono":"NT","title":"Netlify","url":"https://app.netlify.com","desc":"Deploy istantaneo di siti statici","tags":["hosting","deploy"]},{"id":"l-vc","mono":"VC","title":"Vercel","url":"https://vercel.com/dashboard","desc":"Piattaforma frontend e preview","tags":["hosting","web"]},{"id":"l-md","mono":"MD","title":"MDN Web Docs","url":"https://developer.mozilla.org","desc":"Documentazione ufficiale HTML, CSS e JS","tags":["docs","web","javascript"]},{"id":"l-ci","mono":"CI","title":"Can I Use","url":"https://caniuse.com","desc":"Compatibilità browser per API web","tags":["css","browser"]},{"id":"l-rj","mono":"RJ","title":"Regex101","url":"https://regex101.com","desc":"Test e debug di espressioni regolari","tags":["regex","strumenti"]},{"id":"l-jf","mono":"JF","title":"JSON Formatter","url":"https://jsonformatter.curiousconcept.com","desc":"Validazione e formattazione JSON","tags":["json","dati"]}]},{"id":"cat-notizie","title":"Notizie & Approfondimenti","color":"#f43f5e","links":[{"id":"l-an","mono":"AN","title":"ANSA","url":"https://www.ansa.it","desc":"Agenzia di stampa nazionale e internazionale","tags":["news","italia"]},{"id":"l-po","mono":"PO","title":"Il Post","url":"https://www.ilpost.it","desc":"Quotidiano online, spiegazioni e podcast","tags":["news","approfondimenti"]},{"id":"l-s2","mono":"S2","title":"Il Sole 24 Ore","url":"https://www.ilsole24ore.com","desc":"Economia, finanza e normativa","tags":["economia","finanza"]},{"id":"l-hn","mono":"HN","title":"Hacker News","url":"https://news.ycombinator.com","desc":"Notizie su tecnologia, startup e software","tags":["tech","startup"]},{"id":"l-av","mono":"AV","title":"The Verge","url":"https://www.theverge.com","desc":"Tecnologia, scienza e cultura digitale","tags":["tech","gadget"]},{"id":"l-ar","mono":"AR","title":"Ars Technica","url":"https://arstechnica.com","desc":"Analisi approfondite su informatica e scienza","tags":["tech","scienza"]},{"id":"l-wi","mono":"WI","title":"Wikipedia","url":"https://it.wikipedia.org","desc":"Enciclopedia libera multilingua","tags":["enciclopedia","ricerca"]}]},{"id":"cat-servizi","title":"Servizi & Utility","color":"#06b6d4","links":[{"id":"l-sp","mono":"SP","title":"Speedtest","url":"https://www.speedtest.net","desc":"Misurazione velocità connessione internet","tags":["rete","velocità"]},{"id":"l-io","mono":"IO","title":"App IO / Servizi PA","url":"https://io.italia.it","desc":"Servizi pubblici digitali e notifiche","tags":["pa","spid"]},{"id":"l-pi","mono":"PI","title":"Poste Italiane","url":"https://www.poste.it","desc":"Spedizioni, tracciamento e servizi postali","tags":["pacchi","posta"]},{"id":"l-am","mono":"AM","title":"Amazon","url":"https://www.amazon.it","desc":"Acquisti online e tracciamento ordini","tags":["shopping","ordini"]},{"id":"l-me","mono":"ME","title":"3B Meteo","url":"https://www.3bmeteo.com","desc":"Previsioni meteo dettagliate","tags":["meteo","tempo"]},{"id":"l-tn","mono":"TN","title":"Trenitalia","url":"https://www.trenitalia.com","desc":"Orari, biglietti e stato treni in tempo reale","tags":["treni","viaggi"]},{"id":"l-it","mono":"IT","title":"Italo Treno","url":"https://www.italotreno.it","desc":"Alta velocità e gestione prenotazioni","tags":["treni","viaggi"]}]},{"id":"cat-design","title":"Design & Media","color":"#ec4899","links":[{"id":"l-fg","mono":"FG","title":"Figma","url":"https://www.figma.com","desc":"Progettazione interfacce e prototipi","tags":["ui","ux","grafica"]},{"id":"l-cv","mono":"CV","title":"Canva","url":"https://www.canva.com","desc":"Grafica rapida, presentazioni e social","tags":["grafica","presentazioni"]},{"id":"l-un","mono":"UN","title":"Unsplash","url":"https://unsplash.com","desc":"Fotografie ad alta risoluzione gratuite","tags":["foto","immagini"]},{"id":"l-hi","mono":"HI","title":"Heroicons","url":"https://heroicons.com","desc":"Icone SVG pulite per interfacce web","tags":["icone","svg"]},{"id":"l-gf","mono":"GF","title":"Google Fonts","url":"https://fonts.google.com","desc":"Catalogo font web open-source","tags":["font","tipografia"]},{"id":"l-yt","mono":"YT","title":"YouTube","url":"https://www.youtube.com","desc":"Video, tutorial e canali iscritti","tags":["video","tutorial"]},{"id":"l-sf","mono":"SF","title":"Spotify Web","url":"https://open.spotify.com","desc":"Musica e podcast in streaming","tags":["musica","podcast"]}]},{"id":"cat-finanza","title":"Finanza & Strumenti","color":"#10b981","links":[{"id":"l-pp","mono":"PP","title":"PayPal","url":"https://www.paypal.com","desc":"Pagamenti digitali e gestione transazioni","tags":["pagamenti","conto"]},{"id":"l-rv","mono":"RV","title":"Revolut","url":"https://app.revolut.com","desc":"Conto multivaluta e carte virtuali","tags":["banca","carte"]},{"id":"l-yf","mono":"YF","title":"Yahoo Finanza","url":"https://it.finance.yahoo.com","desc":"Quotazioni, indici e portafogli","tags":["borsa","mercati"]},{"id":"l-jg","mono":"JG","title":"JustETF","url":"https://www.justetf.com/it","desc":"Ricerca e confronto ETF europei","tags":["etf","investimenti"]},{"id":"l-xe","mono":"XE","title":"XE Convertitore","url":"https://www.xe.com/it/currencyconverter/","desc":"Tassi di cambio valute in tempo reale","tags":["valute","cambio"]}]}]},{"id":"ws-lavoro","name":"Lavoro","color":"#34d399","categories":[{"id":"cat-work-comunicazione","title":"Comunicazione & Riunioni","color":"#38bdf8","links":[{"id":"wl-gm","mono":"GM","title":"Posta Aziendale","url":"https://mail.google.com","desc":"Casella email di lavoro","tags":["email","posta"],"pinned":true},{"id":"wl-mt","mono":"MT","title":"Google Meet","url":"https://meet.google.com","desc":"Videoconferenze e call di team","tags":["call","riunioni"]},{"id":"wl-zm","mono":"ZM","title":"Zoom","url":"https://app.zoom.us","desc":"Riunioni con clienti e webinar","tags":["call","video"]},{"id":"wl-sl","mono":"SL","title":"Slack","url":"https://app.slack.com","desc":"Canali operativi e messaggistica team","tags":["chat","team"]},{"id":"wl-tm","mono":"TM","title":"Microsoft Teams","url":"https://teams.microsoft.com","desc":"Collaborazione e riunioni aziendali","tags":["chat","microsoft"]}]},{"id":"cat-work-progetti","title":"Progetti & Documenti","color":"#34d399","links":[{"id":"wl-no","mono":"NO","title":"Notion Workspace","url":"https://www.notion.so","desc":"Documentazione interna e procedure","tags":["wiki","docs"]},{"id":"wl-jr","mono":"JR","title":"Jira","url":"https://id.atlassian.com","desc":"Tracciamento attività e sprint","tags":["task","agile"]},{"id":"wl-gd","mono":"GD","title":"Drive Condiviso","url":"https://drive.google.com","desc":"Cartelle di progetto e fogli condivisi","tags":["cloud","file"]},{"id":"wl-gh","mono":"GH","title":"GitHub Organizzazione","url":"https://github.com","desc":"Codice sorgente e pull request","tags":["git","repository"]}]},{"id":"cat-work-ai","title":"AI & Ricerca Operativa","color":"#a78bfa","links":[{"id":"wl-ge","mono":"GE","title":"Gemini","url":"https://gemini.google.com","desc":"Analisi documenti, bozze e sintesi","tags":["ai","ricerca"]},{"id":"wl-cl","mono":"CL","title":"Claude","url":"https://claude.ai","desc":"Revisione testi e programmazione","tags":["ai","codice"]},{"id":"wl-px","mono":"PX","title":"Perplexity","url":"https://www.perplexity.ai","desc":"Ricerche rapide con fonti citate","tags":["ai","fonti"]}]},{"id":"cat-work-amministrazione","title":"Amministrazione & Fisco","color":"#f59e0b","links":[{"id":"wl-ae","mono":"AE","title":"Agenzia delle Entrate","url":"https://www.agenziaentrate.gov.it","desc":"Cassetto fiscale e fatturazione","tags":["fisco","fatture"]},{"id":"wl-in","mono":"IN","title":"INPS","url":"https://www.inps.it","desc":"Posizione previdenziale e servizi","tags":["previdenza","pa"]},{"id":"wl-li","mono":"LI","title":"LinkedIn","url":"https://www.linkedin.com","desc":"Rete professionale e contatti","tags":["rete","lavoro"]}]}]}]}];
     const BACKUP_POLICY_STATE = {
   "email": "davidelocaputo@gmail.com",
   "web3formsKey": "37ffda43-119f-4042-94f6-d94fa0c36afc",
@@ -1014,9 +808,9 @@
   "emailMinorFrequency": "quarterly",
   "githubMinorFrequency": "quarterly",
   "lastMinorUpdateAt": 0,
-  "lastPeriodicEmailBackupAt": 0,
+  "lastPeriodicEmailBackupAt": 1796257218542,
   "lastPeriodicEmailPeriodKey": "2026-Q4",
-  "lastPeriodicGhBackupAt": 0,
+  "lastPeriodicGhBackupAt": 1796257179003,
   "lastPeriodicGhPeriodKey": "2026-Q4"
 };
 
@@ -2657,37 +2451,10 @@
       };
       const ALLOWED_COLUMNS = ["auto", "2", "3", "4", "5", "6", "7", "8"];
       const ALLOWED_FREQS = ["never", "every", "monthly", "quarterly", "yearly"];
-      const WORKSPACE_COLORS = ["#38bdf8", "#818cf8", "#a78bfa", "#34d399", "#fbbf24", "#2dd4bf", "#22d3ee", "#fb7185", "#e879f9", "#fb923c"];
+      const WORKSPACE_COLORS = ["#38bdf8", "#34d399", "#a78bfa", "#f59e0b", "#f43f5e", "#06b6d4", "#ec4899"];
 
       function deepClone(obj) {
         return JSON.parse(JSON.stringify(obj));
-      }
-
-      function hexToRgbComponents(hex) {
-        const clean = String(hex || "").trim().replace(/^#/, "");
-        if (/^[0-9a-fA-F]{3}$/.test(clean)) {
-          return {
-            r: parseInt(clean[0] + clean[0], 16),
-            g: parseInt(clean[1] + clean[1], 16),
-            b: parseInt(clean[2] + clean[2], 16)
-          };
-        }
-        if (/^[0-9a-fA-F]{6}$/.test(clean)) {
-          return {
-            r: parseInt(clean.slice(0, 2), 16),
-            g: parseInt(clean.slice(2, 4), 16),
-            b: parseInt(clean.slice(4, 6), 16)
-          };
-        }
-        return { r: 56, g: 189, b: 248 };
-      }
-
-      function getCategoryBadgeStyle(catColor) {
-        const validHex = /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(String(catColor || "").trim())
-          ? String(catColor).trim()
-          : "#38bdf8";
-        const { r, g, b } = hexToRgbComponents(validHex);
-        return `background-color: rgba(${r}, ${g}, ${b}, 0.16); color: ${validHex}; border-color: rgba(${r}, ${g}, ${b}, 0.35);`;
       }
 
       function setupPwaManifest(themeHex = "#0b0f17") {
@@ -3860,13 +3627,12 @@
           `# Changelog — Raccolta Link\n\n` +
           `Registro cronologico completo delle release, dell'evoluzione progettuale e di tutte le modifiche successive apportate a **Raccolta Link**.\n\n` +
           `## [${verStr}] — ${createdStr} · Evoluzione Completa e Release Base\n` +
-          `- **Fase 1 — Struttura Base, Griglia Compatta & Temi**: creazione dell'architettura single-file (\`index.html\`) senza dipendenze server, riquadri categoria compatti a scorrimento interno con monogrammi a 2 lettere colorati per categoria e favicon ad alta nitidezza, ricerca istantanea (\`/\`), pillole categoria con scroll-spy e 5 temi grafici (*Scuro Notte*, *Nero OLED*, *Nordico*, *Carta Chiara*, *Seppia Caldo*).\n` +
-          `- **Fase 2 — Quick Launcher & Spazi Indipendenti**: introduzione del Quick Launcher popup da tastiera con priorità intelligente (Monogramma → Prefisso → Nome → URL → Tag) e supporto a più spazi indipendenti (*Personale* con 10 categorie, *Lavoro*, ecc.) con cambio rapido tramite selettore o scorciatoie \`Alt + 1..9\`.\n` +
+          `- **Fase 1 — Struttura Base, Griglia Compatta & Temi**: creazione dell'architettura single-file (\`index.html\`) senza dipendenze server, riquadri categoria compatti a scorrimento interno con monogrammi a 2 lettere e favicon ad alta nitidezza, ricerca istantanea (\`/\`), pillole categoria con scroll-spy e 5 temi grafici (*Scuro Notte*, *Nero OLED*, *Nordico*, *Carta Chiara*, *Seppia Caldo*).\n` +
+          `- **Fase 2 — Quick Launcher & Spazi Indipendenti**: introduzione del Quick Launcher popup da tastiera con priorità intelligente (Monogramma → Prefisso → Nome → URL → Tag) e supporto a più spazi indipendenti (*Personale*, *Lavoro*, ecc.) con cambio rapido tramite selettore o scorciatoie \`Alt + 1..9\`.\n` +
           `- **Fase 3 — Modalità Modifica, Cifratura AES-256 & Sync GitHub**: riordino Drag & Drop di link e categorie, cassaforte cifrata AES-256-GCM integrata per proteggere le modifiche e il Personal Access Token di GitHub, Codice di Ripristino (\`RL-XXXX-XXXX-XXXX\`), baloon informativo \`?\` per il rinnovo rapido del token e pubblicazione automatica su GitHub Pages.\n` +
           `- **Fase 4 — Versioning Automatico, Upload Nuova Versione & Testata a 3 Righe**: introduzione della funzione **Upload nuova versione** (con icona \`i\` e baloon hover) che trapianta automaticamente spazi, link, tema, backup e cassaforte cifrata nel nuovo \`.html\`; numerazione automatica \`vX.Y\` nel footer, cronologia locale delle ultime 5 versioni, testata su 3 righe con categorie trascinabili via mouse/rotellina e schede a larghezza fissa configurabile (default \`320px\`, 2–8 colonne) con calcolo automatico dei margini laterali.\n` +
           `- **Fase 5 — Protezione Visualizzazione, Backup Email con Allegati & Archivio \`storico/\`**: cifratura AES-256 opzionale anche per la visualizzazione pubblica (con password condivisa o dedicata di sola lettura), invio email automatico con 3 allegati (\`_old.html\`, \`_new.html\`, \`_backup.json\`) agli update maggiori, pulsante di test/attivazione immediata email, backup periodici configurabili (trimestrale/mensile/annuale) e archiviazione cronologica nella cartella \`storico/\` su GitHub.\n` +
-          `- **Fase 6 — Produttività Avanzata, Controllo Link & Documentazione Automatica**: Quick Launcher trasversale su tutti gli spazi, importazione preferiti browser (\`bookmarks.html\`) in sezione dedicata con avviso duplicati non bloccante, assistente trasferimento tra spazi (\`⇄\`), copia rapida URL (\`⧉\`) su hover, apertura in blocco categoria (\`↗ Tutti\`), link fissati in alto (\`★\`), auto-compilazione titolo/monogramma, icone intranet, modalità App (PWA), controllo link non raggiungibili (\`Controlla link\`) e aggiornamento automatico di \`README.md\` e \`CHANGELOG.md\` su GitHub.\n` +
-          `- **Fase 7 — Ripristino Tipografia, Monogrammi per Categoria, Favicon 16px & 10 Categorie Predefinite**: ripristinati i caratteri dei link a \`13px\` con font *JetBrains Mono* per i monogrammi, colorazione dinamica dei monogrammi coordinata al colore della rispettiva categoria, favicon ad alta definizione \`16×16 px\` nel riquadro \`20×20 px\` e catalogo predefinito completo con 10 categorie (81 link) in *Personale*.`;
+          `- **Fase 6 — Produttività Avanzata, Controllo Link & Documentazione Automatica**: Quick Launcher trasversale su tutti gli spazi, importazione preferiti browser (\`bookmarks.html\`) in sezione dedicata con avviso duplicati non bloccante, assistente trasferimento tra spazi (\`⇄\`), copia rapida URL (\`⧉\`) su hover, apertura in blocco categoria (\`↗ Tutti\`), link fissati in alto (\`★\`), auto-compilazione titolo/monogramma, icone intranet, modalità App (PWA), controllo link non raggiungibili (\`Controlla link\`) e aggiornamento automatico di \`README.md\` e \`CHANGELOG.md\` su GitHub.`;
 
         if (Array.isArray(changelogEntries) && changelogEntries.length > 0) {
           changelogEntries.forEach((item) => {
@@ -3956,9 +3722,11 @@
             : `Aggiornamento catalogo (${workspaces.length} spazi · ${countAllLinks(workspaces)} link)`);
 
         try {
+          // 1. Aggiorna README.md nella stessa cartella del file principale
           const readmeContent = buildReadmeMarkdownContent();
           await putSingleFileToGitHub(cfg, readmePath, readmeContent, `Aggiorna README.md (${verStr})`);
 
+          // 2. Legge l'eventuale CHANGELOG.md esistente su GitHub e appende la nuova modifica con data
           const remoteChangelog = await getSingleFileFromGitHub(cfg, changelogPath);
           let updatedChangelog = "";
           if (remoteChangelog.exists && remoteChangelog.content.trim()) {
@@ -4635,8 +4403,8 @@
                   <div class="flex items-center justify-between gap-2">
                     <div class="flex items-center gap-1.5 min-w-0">
                       <span
-                        style="${getCategoryBadgeStyle(item.cat.color)}"
-                        class="mono-badge"
+                        style="background-color: var(--bg-elevated); border-color: var(--border-strong); color: #fda4af;"
+                        class="w-5 h-5 rounded text-[10px] font-bold font-mono inline-flex items-center justify-center border shrink-0"
                       >${escapeHtml(computeMonogram(item.lnk.mono, item.lnk.title))}</span>
                       <span class="font-semibold truncate">${escapeHtml(item.lnk.title)}</span>
                       <span style="color: var(--text-muted);" class="text-[10.5px] truncate">(${escapeHtml(item.ws.name)} → ${escapeHtml(item.cat.title)})</span>
@@ -4882,7 +4650,7 @@
 
       function getFaviconUrl(url) {
         const domain = extractDomain(url);
-        return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64`;
+        return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=32`;
       }
 
       function computeMonogram(mono, title) {
@@ -4902,9 +4670,9 @@
             <span
               title="Indirizzo di rete locale / intranet"
               style="background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);"
-              class="w-5 h-5 rounded-[5px] border inline-flex items-center justify-center shrink-0"
+              class="w-5 h-5 rounded border inline-flex items-center justify-center shrink-0"
             >
-              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
+              <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
               </svg>
             </span>
@@ -4912,14 +4680,14 @@
         }
         const favUrl = getFaviconUrl(url);
         return `
-          <span class="favicon-frame">
+          <span class="w-5 h-5 rounded bg-white border border-slate-200/80 inline-flex items-center justify-center shrink-0 overflow-hidden">
             <img
               src="${escapeHtml(favUrl)}"
               alt=""
-              width="16"
-              height="16"
+              width="14"
+              height="14"
               loading="lazy"
-              class="w-4 h-4 object-contain rounded-[2px]"
+              class="w-3.5 h-3.5 object-contain"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
             />
             <span style="display:none; color: #334155;" class="text-[9px] font-bold font-mono items-center justify-center">${escapeHtml(mono)}</span>
@@ -5135,7 +4903,6 @@
 
         gridEl.innerHTML = filteredCatalog
           .map((cat, catIdx) => {
-            const catBadgeStyle = getCategoryBadgeStyle(cat.color);
             const linksHtml = cat.visibleLinks
               .map((lnk, linkIdx) => {
                 const mono = computeMonogram(lnk.mono, lnk.title);
@@ -5156,12 +4923,12 @@
                       <div class="flex items-center gap-1.5 min-w-0">
                         <span style="color: var(--text-muted);" class="text-xs cursor-grab" title="Trascina per spostare">⋮⋮</span>
                         <span
-                          style="${isBroken ? "background-color: rgba(244, 63, 94, 0.16); border-color: rgba(244, 63, 94, 0.45); color: #fda4af;" : catBadgeStyle}"
-                          class="mono-badge"
+                          style="background-color: var(--bg-elevated); border-color: var(--border-strong); color: ${isBroken ? "#fda4af" : "var(--accent)"};"
+                          class="w-5 h-5 rounded text-[10px] font-bold font-mono inline-flex items-center justify-center border shrink-0"
                         >
                           ${escapeHtml(mono)}
                         </span>
-                        <span class="text-[13px] font-medium truncate">${escapeHtml(lnk.title)}</span>
+                        <span class="text-xs font-medium truncate">${escapeHtml(lnk.title)}</span>
                         ${isBroken ? `<span title="Link non raggiungibile" class="text-[10px] font-bold text-rose-400 shrink-0">!</span>` : ""}
                       </div>
 
@@ -5237,22 +5004,22 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     title="${escapeHtml(tooltipText)}"
-                    class="link-row ${isBroken ? "link-broken" : ""} h-8 px-1.5 rounded-lg flex items-center justify-between gap-2 group"
+                    class="link-row ${isBroken ? "link-broken" : ""} h-8 px-1.5 rounded-lg flex items-center justify-between gap-1.5 group"
                   >
-                    <div class="flex items-center gap-1.5 min-w-0 flex-1">
+                    <div class="flex items-center gap-1.5 min-w-0">
                       <span
-                        style="${isBroken ? "background-color: rgba(244, 63, 94, 0.16); border-color: rgba(244, 63, 94, 0.45); color: #fda4af;" : catBadgeStyle}"
-                        class="mono-badge"
+                        style="background-color: var(--bg-elevated); border-color: var(--border-strong); color: ${isBroken ? "#fda4af" : "var(--accent)"};"
+                        class="w-5 h-5 rounded text-[10px] font-bold font-mono inline-flex items-center justify-center border shrink-0"
                       >
                         ${escapeHtml(mono)}
                       </span>
                       ${renderLinkIconBadge(lnk.url, mono)}
-                      <span class="text-[13px] font-medium truncate">${escapeHtml(lnk.title)}</span>
-                      ${isPinned ? `<span style="color: #f59e0b;" class="text-[10.5px] shrink-0" title="Fissato in alto">★</span>` : ""}
+                      <span class="text-[12.5px] font-medium truncate">${escapeHtml(lnk.title)}</span>
+                      ${isPinned ? `<span style="color: #f59e0b;" class="text-[10px] shrink-0" title="Fissato in alto">★</span>` : ""}
                       ${isBroken ? `<span class="text-[9.5px] font-bold px-1 rounded bg-rose-500/20 text-rose-300 shrink-0" title="Segnalato non raggiungibile">!</span>` : ""}
                     </div>
 
-                    <span style="color: var(--text-muted);" class="row-domain text-[11px] truncate max-w-[95px] shrink-0">
+                    <span style="color: var(--text-muted);" class="row-domain text-[11px] truncate max-w-[100px] shrink-0">
                       ${escapeHtml(domain)}
                     </span>
                     <span class="row-hover-actions items-center gap-1 shrink-0">
@@ -5338,7 +5105,7 @@
                   }
                   <span
                     style="background-color: var(--bg-elevated); color: var(--text-secondary); border-color: var(--border-subtle);"
-                    class="text-[11px] font-semibold px-2 py-0.5 rounded-full border shrink-0 tabular-nums"
+                    class="text-[10.5px] font-semibold px-2 py-0.5 rounded-full border shrink-0"
                   >
                     ${cat.visibleLinks.length}
                   </span>
@@ -5357,7 +5124,7 @@
                 >
                   <div class="flex items-center gap-2 min-w-0">
                     <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background-color: ${escapeHtml(cat.color || "#38bdf8")};"></span>
-                    <h2 class="text-[13.5px] font-semibold tracking-tight truncate">${escapeHtml(cat.title)}</h2>
+                    <h2 class="text-[13px] font-semibold tracking-tight truncate">${escapeHtml(cat.title)}</h2>
                   </div>
                   ${editCatControls}
                 </div>
@@ -5508,7 +5275,6 @@
             const isSelected = idx === launcherSelectedIndex;
             const mono = computeMonogram(item.lnk.mono, item.lnk.title);
             const domain = extractDomain(item.lnk.url);
-            const catBadgeStyle = getCategoryBadgeStyle(item.cat.color);
 
             const wsBadgeHtml = !item.isCurrentWs
               ? `<span
@@ -5536,9 +5302,9 @@
                     style="${
                       isSelected
                         ? "background-color: var(--accent); color: var(--accent-contrast); border-color: var(--accent);"
-                        : catBadgeStyle
+                        : "background-color: var(--bg-elevated); color: var(--accent); border-color: var(--border-strong);"
                     }"
-                    class="mono-badge"
+                    class="w-6 h-6 rounded-md text-[10.5px] font-bold font-mono inline-flex items-center justify-center border shrink-0"
                   >
                     ${highlightMatch(mono, launcherQuery)}
                   </span>
@@ -5546,9 +5312,9 @@
                   ${renderLinkIconBadge(item.lnk.url, mono)}
 
                   <div class="min-w-0">
-                    <div class="text-[13px] font-semibold truncate flex items-center gap-1">
+                    <div class="text-xs font-semibold truncate flex items-center gap-1">
                       <span class="truncate">${highlightMatch(item.lnk.title, launcherQuery)}</span>
-                      ${item.lnk.pinned ? `<span style="color: #f59e0b;" class="text-[10.5px] shrink-0">★</span>` : ""}
+                      ${item.lnk.pinned ? `<span style="color: #f59e0b;" class="text-[10px] shrink-0">★</span>` : ""}
                       ${wsBadgeHtml}
                     </div>
                     <div style="color: var(--text-muted);" class="text-[10.5px] truncate">
@@ -6682,7 +6448,7 @@
         });
       }
 
-      // Modale Categoria (con palette dei 10 colori distintivi + selettore libero)
+      // Modale Categoria
       function openCategoryModal(mode = "add", catId = null) {
         if (!isEditingAllowed()) {
           openLockSyncModal();
@@ -6690,24 +6456,9 @@
         }
         const isEdit = mode === "edit";
         const cat = isEdit ? catalog.find((c) => c.id === catId) : null;
-        const currentColor = cat ? cat.color || "#38bdf8" : "#38bdf8";
-
-        const swatchesHtml = WORKSPACE_COLORS.map(
-          (hex) => `
-            <button
-              type="button"
-              data-cat-swatch="${hex}"
-              style="background-color: ${hex};"
-              class="w-6 h-6 rounded-full cursor-pointer transition-transform ${
-                hex.toLowerCase() === currentColor.toLowerCase() ? "scale-110 ring-2 ring-white/85" : "opacity-80 hover:opacity-100"
-              }"
-              title="${hex}"
-            ></button>
-          `
-        ).join("");
 
         openModal(`
-          <form id="cat-form" class="p-5 flex flex-col gap-3.5">
+          <form id="cat-form" class="p-5 flex flex-col gap-3">
             <div class="flex items-center justify-between">
               <h3 class="text-base font-bold">${isEdit ? "Modifica Categoria" : "Nuova Categoria"}</h3>
               <button type="button" data-close-modal="true" style="color: var(--text-secondary);" class="w-7 h-7 rounded-lg text-lg font-bold cursor-pointer">&times;</button>
@@ -6727,23 +6478,17 @@
             </div>
 
             <div>
-              <label style="color: var(--text-secondary);" class="block text-[11px] font-medium mb-1.5">Colore categoria e monogrammi</label>
-              <div class="flex items-center gap-2 flex-wrap">
-                <div id="cat-color-swatches" class="flex items-center gap-1.5 flex-wrap">
-                  ${swatchesHtml}
-                </div>
-                <input
-                  id="cat-color-input"
-                  type="color"
-                  value="${escapeHtml(currentColor)}"
-                  title="Scegli un colore personalizzato"
-                  style="background-color: var(--bg-elevated); border-color: var(--border-subtle);"
-                  class="w-9 h-7 p-0.5 rounded-lg border cursor-pointer"
-                />
-              </div>
+              <label style="color: var(--text-secondary);" class="block text-[11px] font-medium mb-1">Colore identificativo</label>
+              <input
+                id="cat-color-input"
+                type="color"
+                value="${escapeHtml(cat ? cat.color || "#38bdf8" : "#38bdf8")}"
+                style="background-color: var(--bg-elevated); border-color: var(--border-subtle);"
+                class="w-20 h-9 p-1 rounded-lg border cursor-pointer"
+              />
             </div>
 
-            <div class="flex items-center justify-end gap-2 pt-1">
+            <div class="flex items-center justify-end gap-2 pt-2">
               <button
                 type="button"
                 data-close-modal="true"
@@ -6763,25 +6508,10 @@
           </form>
         `);
 
-        const colorInputEl = document.getElementById("cat-color-input");
-        const swatchesWrap = document.getElementById("cat-color-swatches");
-        swatchesWrap.addEventListener("click", (e) => {
-          const btn = e.target.closest("[data-cat-swatch]");
-          if (!btn) return;
-          const chosenHex = btn.getAttribute("data-cat-swatch");
-          colorInputEl.value = chosenHex;
-          swatchesWrap.querySelectorAll("[data-cat-swatch]").forEach((el) => {
-            const active = el.getAttribute("data-cat-swatch") === chosenHex;
-            el.className = `w-6 h-6 rounded-full cursor-pointer transition-transform ${
-              active ? "scale-110 ring-2 ring-white/85" : "opacity-80 hover:opacity-100"
-            }`;
-          });
-        });
-
         document.getElementById("cat-form").addEventListener("submit", async (e) => {
           e.preventDefault();
           const title = document.getElementById("cat-title-input").value.trim();
-          const color = colorInputEl.value;
+          const color = document.getElementById("cat-color-input").value;
           if (!title) return;
 
           if (isEdit && cat) {
@@ -9407,5 +9137,50 @@
       }
     })();
   </script>
-</body>
-</html>
+
+<div id="crx-mouse-redesign-content-root" style="position: fixed; top: 0px; left: 0px; width: 0px; height: 0px; overflow: visible; z-index: 2147483647; pointer-events: none;"></div><div class="glasp-extension-toaster glasp-extension-toaster--youtube-summary" data-glasp-print="hide" dir="ltr" style="text-align: start; display: block; width: 320px; margin: unset; padding: unset; border: unset; border-radius: unset; outline: unset; background-color: unset; box-shadow: unset; position: fixed; top: 40px; right: 24px; z-index: 2147483647;"></div><webhighlights-element-registry data-wh-world="xyle0l4y" elements-count="70"></webhighlights-element-registry><div id="webhighlights-notificationshldjnlbobkdkghfidgoecgmklcemanhm"></div><style id="web-highlights-global-style-variables">:root { --wh-slate-50: #f8fafc;--wh-slate-100: #f1f5f9;--wh-slate-200: #e2e8f0;--wh-slate-300: #cbd5e1;--wh-slate-400: #94a3b8;--wh-slate-500: #64748b;--wh-slate-600: #475569;--wh-slate-700: #334155;--wh-slate-800: #1e293b;--wh-slate-900: #0f172a;--wh-slate-950: #020617;--wh-primary-50: rgb(188, 220, 205);--wh-primary-100: rgb(154, 208, 185);--wh-primary-200: rgb(120, 197, 164);--wh-primary-300: rgb(86, 186, 144);--wh-primary-400: rgb(53, 176, 125);--wh-primary-500: rgb(0, 179, 122);--wh-primary-600: hsl(161, 100%, 33%);--wh-primary-700: hsl(161, 100%, 31%);--wh-primary-800: hsl(161, 100%, 29%);--wh-primary-900: hsl(161, 100%, 25%);--wh-primary-950: hsl(161, 100%, 20%);--wh-secondary-50: hsl(218, 22%, 27%);--wh-secondary-100: hsl(218, 22%, 23%);--wh-secondary-200: hsl(218, 22%, 22%);--wh-secondary-300: hsl(218, 22%, 19%);--wh-secondary-400: hsl(218, 22%, 17%);--wh-secondary-500: hsl(218, 22%, 15%);--wh-secondary-600: hsl(218, 22%, 13%);--wh-secondary-700: hsl(218, 22%, 11%);--wh-secondary-800: hsl(218, 22%, 9%);--wh-secondary-900: hsl(218, 22%, 5%);--wh-secondary-950: hsl(218, 22%, 3%);--wh-gray-50: #f9fafb;--wh-gray-100: #f3f4f6;--wh-gray-200: #e5e7eb;--wh-gray-300: #d1d5db;--wh-gray-400: #9ca3af;--wh-gray-500: #6b7280;--wh-gray-600: #4b5563;--wh-gray-700: #374151;--wh-gray-800: #1f2937;--wh-gray-900: #111827;--wh-gray-950: #030712;--wh-zinc-50: #fafafa;--wh-zinc-100: #f4f4f5;--wh-zinc-200: #e4e4e7;--wh-zinc-300: #d4d4d8;--wh-zinc-400: #a1a1aa;--wh-zinc-500: #71717a;--wh-zinc-600: #52525b;--wh-zinc-700: #3f3f46;--wh-zinc-800: #27272a;--wh-zinc-900: #18181b;--wh-zinc-950: #09090b;--wh-neutral-50: #fafafa;--wh-neutral-100: #f5f5f5;--wh-neutral-200: #e5e5e5;--wh-neutral-300: #d4d4d4;--wh-neutral-400: #a3a3a3;--wh-neutral-500: #737373;--wh-neutral-600: #525252;--wh-neutral-700: #404040;--wh-neutral-800: #262626;--wh-neutral-900: #171717;--wh-neutral-950: #0a0a0a;--wh-stone-50: #fafaf9;--wh-stone-100: #f5f5f4;--wh-stone-200: #e7e5e4;--wh-stone-300: #d6d3d1;--wh-stone-400: #a8a29e;--wh-stone-500: #78716c;--wh-stone-600: #57534e;--wh-stone-700: #44403c;--wh-stone-800: #292524;--wh-stone-900: #1c1917;--wh-stone-950: #0c0a09;--wh-red-50: #fef2f2;--wh-red-100: #fee2e2;--wh-red-200: #fecaca;--wh-red-300: #fca5a5;--wh-red-400: #f87171;--wh-red-500: #ef4444;--wh-red-600: #dc2626;--wh-red-700: #b91c1c;--wh-red-800: #991b1b;--wh-red-900: #7f1d1d;--wh-red-950: #450a0a;--wh-orange-50: #fff7ed;--wh-orange-100: #ffedd5;--wh-orange-200: #fed7aa;--wh-orange-300: #fdba74;--wh-orange-400: #fb923c;--wh-orange-500: #f97316;--wh-orange-600: #ea580c;--wh-orange-700: #c2410c;--wh-orange-800: #9a3412;--wh-orange-900: #7c2d12;--wh-orange-950: #431407;--wh-amber-50: #fffbeb;--wh-amber-100: #fef3c7;--wh-amber-200: #fde68a;--wh-amber-300: #fcd34d;--wh-amber-400: #fbbf24;--wh-amber-500: #f59e0b;--wh-amber-600: #d97706;--wh-amber-700: #b45309;--wh-amber-800: #92400e;--wh-amber-900: #78350f;--wh-amber-950: #451a03;--wh-yellow-50: #fefce8;--wh-yellow-100: #fef9c3;--wh-yellow-200: #fef08a;--wh-yellow-300: #fde047;--wh-yellow-400: #facc15;--wh-yellow-500: #eab308;--wh-yellow-600: #ca8a04;--wh-yellow-700: #a16207;--wh-yellow-800: #854d0e;--wh-yellow-900: #713f12;--wh-yellow-950: #422006;--wh-lime-50: #f7fee7;--wh-lime-100: #ecfccb;--wh-lime-200: #d9f99d;--wh-lime-300: #bef264;--wh-lime-400: #a3e635;--wh-lime-500: #84cc16;--wh-lime-600: #65a30d;--wh-lime-700: #4d7c0f;--wh-lime-800: #3f6212;--wh-lime-900: #365314;--wh-lime-950: #1a2e05;--wh-green-50: #f0fdf4;--wh-green-100: #dcfce7;--wh-green-200: #bbf7d0;--wh-green-300: #86efac;--wh-green-400: #4ade80;--wh-green-500: #22c55e;--wh-green-600: #16a34a;--wh-green-700: #15803d;--wh-green-800: #166534;--wh-green-900: #14532d;--wh-green-950: #052e16;--wh-emerald-50: #ecfdf5;--wh-emerald-100: #d1fae5;--wh-emerald-200: #a7f3d0;--wh-emerald-300: #6ee7b7;--wh-emerald-400: #34d399;--wh-emerald-500: #10b981;--wh-emerald-600: #059669;--wh-emerald-700: #047857;--wh-emerald-800: #065f46;--wh-emerald-900: #064e3b;--wh-emerald-950: #022c22;--wh-teal-50: #f0fdfa;--wh-teal-100: #ccfbf1;--wh-teal-200: #99f6e4;--wh-teal-300: #5eead4;--wh-teal-400: #2dd4bf;--wh-teal-500: #14b8a6;--wh-teal-600: #0d9488;--wh-teal-700: #0f766e;--wh-teal-800: #115e59;--wh-teal-900: #134e4a;--wh-teal-950: #042f2e;--wh-cyan-50: #ecfeff;--wh-cyan-100: #cffafe;--wh-cyan-200: #a5f3fc;--wh-cyan-300: #67e8f9;--wh-cyan-400: #22d3ee;--wh-cyan-500: #06b6d4;--wh-cyan-600: #0891b2;--wh-cyan-700: #0e7490;--wh-cyan-800: #155e75;--wh-cyan-900: #164e63;--wh-cyan-950: #083344;--wh-sky-50: #f0f9ff;--wh-sky-100: #e0f2fe;--wh-sky-200: #bae6fd;--wh-sky-300: #7dd3fc;--wh-sky-400: #38bdf8;--wh-sky-500: #0ea5e9;--wh-sky-600: #0284c7;--wh-sky-700: #0369a1;--wh-sky-800: #075985;--wh-sky-900: #0c4a6e;--wh-sky-950: #082f49;--wh-blue-50: #eff6ff;--wh-blue-100: #dbeafe;--wh-blue-200: #bfdbfe;--wh-blue-300: #93c5fd;--wh-blue-400: #60a5fa;--wh-blue-500: #3b82f6;--wh-blue-600: #2563eb;--wh-blue-700: #1d4ed8;--wh-blue-800: #1e40af;--wh-blue-900: #1e3a8a;--wh-blue-950: #172554;--wh-indigo-50: #eef2ff;--wh-indigo-100: #e0e7ff;--wh-indigo-200: #c7d2fe;--wh-indigo-300: #a5b4fc;--wh-indigo-400: #818cf8;--wh-indigo-500: #6366f1;--wh-indigo-600: #4f46e5;--wh-indigo-700: #4338ca;--wh-indigo-800: #3730a3;--wh-indigo-900: #312e81;--wh-indigo-950: #1e1b4b;--wh-violet-50: #f5f3ff;--wh-violet-100: #ede9fe;--wh-violet-200: #ddd6fe;--wh-violet-300: #c4b5fd;--wh-violet-400: #a78bfa;--wh-violet-500: #8b5cf6;--wh-violet-600: #7c3aed;--wh-violet-700: #6d28d9;--wh-violet-800: #5b21b6;--wh-violet-900: #4c1d95;--wh-violet-950: #2e1065;--wh-purple-50: #faf5ff;--wh-purple-100: #f3e8ff;--wh-purple-200: #e9d5ff;--wh-purple-300: #d8b4fe;--wh-purple-400: #c084fc;--wh-purple-500: #a855f7;--wh-purple-600: #9333ea;--wh-purple-700: #7e22ce;--wh-purple-800: #6b21a8;--wh-purple-900: #581c87;--wh-purple-950: #3b0764;--wh-fuchsia-50: #fdf4ff;--wh-fuchsia-100: #fae8ff;--wh-fuchsia-200: #f5d0fe;--wh-fuchsia-300: #f0abfc;--wh-fuchsia-400: #e879f9;--wh-fuchsia-500: #d946ef;--wh-fuchsia-600: #c026d3;--wh-fuchsia-700: #a21caf;--wh-fuchsia-800: #86198f;--wh-fuchsia-900: #701a75;--wh-fuchsia-950: #4a044e;--wh-pink-50: #fdf2f8;--wh-pink-100: #fce7f3;--wh-pink-200: #fbcfe8;--wh-pink-300: #f9a8d4;--wh-pink-400: #f472b6;--wh-pink-500: #ec4899;--wh-pink-600: #db2777;--wh-pink-700: #be185d;--wh-pink-800: #9d174d;--wh-pink-900: #831843;--wh-pink-950: #500724;--wh-rose-50: #fff1f2;--wh-rose-100: #ffe4e6;--wh-rose-200: #fecdd3;--wh-rose-300: #fda4af;--wh-rose-400: #fb7185;--wh-rose-500: #f43f5e;--wh-rose-600: #e11d48;--wh-rose-700: #be123c;--wh-rose-800: #9f1239;--wh-rose-900: #881337;--wh-rose-950: #4c0519;--wh-primary-color: var(--wh-primary-500);--wh-primary-color-hover: #00a16e;--wh-primary-color-transparent: #00aa7424;--wh-primary-color-transparent-light: #00a8730f;--wh-primary-color-transparent-strong: #00a87340;--wh-primary-color-transparent-stronger: hsla(161, 100%, 33%, 0.5);--wh-primary-color-transparent-strongest: hsla(161, 100%, 33%, 0.75);--wh-primary-light: #53e3a6;--wh-primary-dark: #007f4b;--wh-primary-dark-hover: #017444;--wh-primary-shadow: #00b07841;--wh-primary-shadow-2: #00b07870;--wh-primary-border-color: #c8c8c870;--wh-warning-color: #ff5a1f;--wh-warning-color-light: #feecdc;--wh-ai-primary-decimal: 167, 139, 250;--wh-ai-secondary-decimal  : 147, 51, 234;--wh-ai-accent-decimal: 244, 114, 182;--wh-ai-primary: rgba(var(--wh-ai-primary-decimal), 1);--wh-ai-secondary: rgba(var(--wh-ai-secondary-decimal), 1);--wh-ai-accent: rgba(var(--wh-ai-accent-decimal), 1);--secondary-color: #3d4455;--secondary-color-hover: #3a4052;--secondary-color-transparent: #3d44556b;--secondary-light: #4c556d;--secondary-dark: #252934;--secondary-dark-hover: #191b22;--secondary-dark-transparent: #2e2d2d46;--highlight-color: #92ffaa;--error-color: #d62d4c;--error-color-light: #fde8e8;--error-info: #14854e;--success-color: #0e9f6e;--success-color-light: #def7ec;--font-color: #2f3237;--font-color-light: #626364;--font-color-dark: #252525;--wh-font-family: 'SF Pro Display', 'Inter', ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";--font-family: var(--wh-font-family);--wh-link-color: #1d9bf0;--wh-form-active-color: #3b82f6;--wh-accent-blue: #1f6feb;--BREAKPOINT_XS: 575px;--BREAKPOINT_S: 767px;--BREAKPOINT_M: 991px;--BREAKPOINT_L: 1199px;--BREAKPOINT_XL: 1399px;--BREAKPOINT_XXL: 1699px;--wh-danger-color: var(--wh-red-600);--wh-danger-color-hover: var(--wh-red-700);--wh-font-size: calc(13px * var(--wh-font-size-factor, 1));--wh-blockquote-line-height: 1.3;--wh-aurora-intensity: 0.7;--wh-aurora-image-intensity: 0.2;--wh-font-size-factor: 1;--wh-breakpoint-xs: 575px;--wh-breakpoint-s: 767px;--wh-breakpoint-m: 991px;--wh-breakpoint-l: 1199px;--wh-breakpoint-xl: 1399px;--wh-breakpoint-xxl: 1699px;--wh-font-size-2xs: calc(10px * var(--wh-font-size-factor, 1));--wh-font-size-xs: calc(11px * var(--wh-font-size-factor, 1));--wh-font-size-s: calc(12px * var(--wh-font-size-factor, 1));--wh-font-size-m: calc(13px * var(--wh-font-size-factor, 1));--wh-font-size-l: calc(14px * var(--wh-font-size-factor, 1));--wh-font-size-xl: calc(16px * var(--wh-font-size-factor, 1));--wh-font-size-2xl: calc(18px * var(--wh-font-size-factor, 1));--wh-font-size-3xl: calc(20px * var(--wh-font-size-factor, 1));--wh-font-size-4xl: calc(24px * var(--wh-font-size-factor, 1));--wh-font-size-5xl: calc(30px * var(--wh-font-size-factor, 1));--wh-font-size-6xl: calc(36px * var(--wh-font-size-factor, 1));--wh-spacing-2xs: 2px;--wh-spacing-xs: 4px;--wh-spacing-s: 8px;--wh-spacing-m: 12px;--wh-spacing-l: 16px;--wh-spacing-xl: 24px;--wh-spacing-2xl: 32px;--wh-spacing-3xl: 48px;--wh-spacing-4xl: 64px;--wh-spacing-5xl: 96px;--wh-border-radius-none: 0px;--wh-border-radius-xs: 2px;--wh-border-radius-s: 4px;--wh-border-radius-m: 6px;--wh-border-radius-l: 8px;--wh-border-radius-xl: 12px;--wh-border-radius-2xl: 16px;--wh-border-radius-3xl: 24px;--wh-border-radius-full: 9999px;--wh-font-weight-light: 300;--wh-font-weight-normal: 400;--wh-font-weight-medium: 500;--wh-font-weight-semibold: 600;--wh-font-weight-bold: 700;--wh-font-weight-extrabold: 800;--wh-line-height-tight: 1.25;--wh-line-height-snug: 1.375;--wh-line-height-normal: 1.5;--wh-line-height-relaxed: 1.625;--wh-line-height-loose: 2;--wh-error-text: var(--wh-red-400);--wh-bg-base: var(--wh-secondary-600);--wh-bg-base-hover: var(--wh-secondary-500);--wh-border-base: var(--wh-secondary-200);--wh-border-base-hover: var(--wh-secondary-100);--wh-border-base-strong: var(--wh-secondary-100);--wh-border-base-strong-hover: var(--wh-secondary-50);--wh-bg-base-hover-strong: var(--wh-secondary-300);--wh-bg-back: var(--wh-secondary-700);--wh-bg-back-strong: var(--wh-secondary-800);--wh-bg-back-strong-hover: var(--wh-secondary-900);--wh-bg-back-hover: var(--wh-secondary-600);--wh-bg-back-hover-strong: var(--wh-secondary-800);--wh-border-back: var(--wh-secondary-100);--wh-border-back-strong: var(--wh-secondary-50);--wh-deck-wash-strength: 0.6;--wh-bg-front: var(--wh-secondary-400);--wh-bg-front-strong: var(--wh-secondary-200);--wh-bg-front-strong-hover: var(--wh-secondary-50);--wh-bg-front-hover: var(--wh-secondary-300);--wh-bg-front-hover-strong: var(--wh-secondary-200);--wh-border-front: hsl(227, 20%, 25%);--wh-border-front-strong: hsl(227, 20%, 35%);--wh-border-front-hover: hsl(227, 20%, 55%);--wh-text-stronger: hsl(0, 0%, 95%);--wh-text-strongest: hsl(0, 0%, 100%);--wh-text-strong: hsl(0, 0%, 90%);--wh-text: hsl(0, 0%, 85%);--wh-text-hover: var(--wh-text-strong);--wh-text-light: hsl(0, 0%, 82%);--wh-text-lighter: hsl(0, 0%, 72%);--wh-text-lightest: hsl(0, 0%, 62%);--wh-border-color: hsla(0, 0%, 100%, 0.15);--wh-border-color-strong: hsla(0, 0%, 100%, 0.25);--wh-note-editor-bg-color: hsl(221, 27%, 17%);--wh-note-editor-bg-color-preview: hsl(221, 27%, 15%);--wh-bg-tags: var(--wh-secondary-300);--wh-bg-tags-hover: var(--wh-secondary-200);--wh-syntax-bg-color: rgba(255, 255, 255, 0.05);--wh-fallback-img-color: var(--wh-secondary-600);--wh-bg-disabled: hsl(220, 22%, 18%);--wh-bg-notification-unread: hsla(161, 100%, 20%, 0.15);--wh-bg-notification-unread-hover: hsla(161, 100%, 20%, 0.05);--wh-subtle-gray: rgb(255, 255, 255, 0.1);--wh-shadow: inset 0 0 0.5px 1px hsla(0, 0%, 100%, 0.1),
+      /* 2. shadow ring 👇 */ 0 0 0 1px hsla(230, 13%, 9%, 0.075),
+      /* 3. multiple soft shadows 👇 */ 0 0.3px 0.4px hsla(230, 13%, 9%, 0.02),
+      0 0.9px 1.5px hsla(230, 13%, 9%, 0.045),
+      0 3.5px 6px hsla(230, 13%, 9%, 0.09);--wh-shadow-primary: var(--wh-primary-500) 0px 0px 0px 1px inset,
+      var(--wh-primary-500) 0px 0px 1px;--wh-skeleton-bg: var(--wh-secondary-300);--wh-skeleton-bg-hover: var(--wh-secondary-200);--wh-skeleton-bg-strong: var(--wh-secondary-200);--wh-skeleton-bg-strong-hover: var(--wh-secondary-100);--wh-shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.3);--wh-shadow-s: 0 1px 3px 0 rgba(0, 0, 0, 0.4), 0 1px 2px -1px rgba(0, 0, 0, 0.4);--wh-shadow-m: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.4);--wh-shadow-l: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -4px rgba(0, 0, 0, 0.4);--wh-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 8px 10px -6px rgba(0, 0, 0, 0.4);--wh-shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.5);--wh-warning-bg: rgba(245, 158, 11, 0.08);--wh-warning-bg-hover: rgba(245, 158, 11, 0.10);--wh-warning-border: rgba(245, 158, 11, 0.2);--wh-warning-text: #f59e0b;--wh-aurora-scrim-mid: hsla(218, 22%, 14%, 0.5);--wh-aurora-scrim-strong: hsla(218, 22%, 14%, 0.86);--wh-aurora-scrim-full: hsla(218, 22%, 13%, 0.9);--wh-aurora-title: hsl(0, 0%, 100%);--wh-aurora-text: hsl(0, 0%, 87%);--wh-aurora-text-muted: hsl(218, 10%, 74%);--wh-aurora-tag-bg: hsla(0, 0%, 100%, 0.09);--wh-aurora-tag-bg-hover: hsla(0, 0%, 100%, 0.16);--wh-aurora-tag-border: hsla(0, 0%, 100%, 0.12);--wh-aurora-tag-text: hsl(0, 0%, 92%);--wh-aurora-divider: hsla(0, 0%, 100%, 0.14);--wh-apple-sign-in-bg: #fff;--wh-apple-sign-in-text: #000; }</style><style id="web-highlights-global-styles">
+  webhighlights-sidebar {
+    --wh-font-size: calc(14px * var(--wh-font-size-factor, 1));
+  }
+
+  body.web-highlights-animate {
+    transition: all 300ms linear;
+    transition-property: margin-left, margin-right;
+  }
+
+  body.web-highlights-open {
+    margin-left: 410px !important;
+  }
+
+  web-highlight.webhighlights-highlight {
+    background-color: #92ffaa;
+    cursor: pointer;
+    visibility: visible !important;
+  }
+
+  web-highlight.webhighlights-highlight.webhighlight-with-tags,
+  web-highlight.webhighlights-highlight.webhighlight-with-notes {
+    border-bottom: 2.8px solid gray;
+    border-radius: 0px;
+  }
+
+  web-highlight > *:not(webhighlights-popup-toolbox) {
+    background-color: #92ffaa;
+  }
+
+  webhighlights-popup-toolbox.contains-highlight {
+    transform: translate(-63px, -10px);
+    position: fixed;
+  }
+</style><webhighlights-popup-toolbox data-wh-world="xyle0l4y"></webhighlights-popup-toolbox><webhighlights-marker data-wh-world="xyle0l4y" style="position: fixed; left: 727px; top: 586px;"></webhighlights-marker><div id="give-freely-root-hldjnlbobkdkghfidgoecgmklcemanhm" class="give-freely-root" data-extension-id="hldjnlbobkdkghfidgoecgmklcemanhm" data-extension-name="Web Highlights: PDF &amp; Web Highlighter + Notes &amp; AI Summary" style="display: block;"></div><div id="highlighter--hover-tools" style="display: none;">
+    <div id="highlighter--hover-tools--container">
+        <div class="highlighter--icon highlighter--icon-copy" title="Copy"></div>
+        <div class="highlighter--icon highlighter--icon-change-color" title="Change Color"></div>
+        <div class="highlighter--icon highlighter--icon-delete" title="Delete"></div>
+    </div>
+</div></body><div class="glasp-extension" data-glasp-print="hide" dir="ltr" id="glasp-web-summary-button" style="text-align: start; display: block; width: unset; margin: unset; padding: unset; border: unset; border-radius: unset; outline: unset; background-color: unset; box-shadow: unset; position: fixed; bottom: 16px; right: 16px; z-index: 9999;"><div class="glasp-extension" style="font-family: inherit;"></div></div><webhighlights-sidebar data-wh-world="xyle0l4y" alignment="left" sidebar-width="410"></webhighlights-sidebar></html>
