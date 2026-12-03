@@ -1,0 +1,983 @@
+{
+  "version": 2,
+  "appVersion": "v6.0",
+  "createdAt": "03/12/2026, 01:55",
+  "exportedAt": "2026-12-03T00:55:27.862Z",
+  "theme": "dark-slate",
+  "activeWorkspaceId": "ws-personale",
+  "workspaces": [
+    {
+      "id": "ws-personale",
+      "name": "Personale",
+      "color": "#38bdf8",
+      "categories": [
+        {
+          "id": "cat-quotidiano",
+          "title": "Quotidiano & Posta",
+          "color": "#38bdf8",
+          "links": [
+            {
+              "id": "l-gm",
+              "mono": "GM",
+              "title": "Gmail",
+              "url": "https://mail.google.com",
+              "desc": "Posta elettronica personale Google",
+              "tags": [
+                "email",
+                "posta",
+                "google"
+              ],
+              "pinned": true
+            },
+            {
+              "id": "l-gc",
+              "mono": "GC",
+              "title": "Google Calendar",
+              "url": "https://calendar.google.com",
+              "desc": "Agenda, appuntamenti e promemoria",
+              "tags": [
+                "calendario",
+                "agenda"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-gd",
+              "mono": "GD",
+              "title": "Google Drive",
+              "url": "https://drive.google.com",
+              "desc": "Archivio cloud e documenti condivisi",
+              "tags": [
+                "cloud",
+                "file",
+                "documenti"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-ol",
+              "mono": "OL",
+              "title": "Outlook",
+              "url": "https://outlook.live.com",
+              "desc": "Posta e calendario Microsoft",
+              "tags": [
+                "email",
+                "microsoft"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-wa",
+              "mono": "WA",
+              "title": "WhatsApp Web",
+              "url": "https://web.whatsapp.com",
+              "desc": "Messaggistica istantanea da desktop",
+              "tags": [
+                "chat",
+                "messaggi"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-tg",
+              "mono": "TG",
+              "title": "Telegram Web",
+              "url": "https://web.telegram.org",
+              "desc": "Canali, gruppi e chat cloud",
+              "tags": [
+                "chat",
+                "messaggi"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-mp",
+              "mono": "MP",
+              "title": "Google Maps",
+              "url": "https://maps.google.com",
+              "desc": "Mappe, itinerari e luoghi salvati",
+              "tags": [
+                "mappe",
+                "navigazione"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-tr",
+              "mono": "TR",
+              "title": "DeepL Traduttore",
+              "url": "https://www.deepl.com/translator",
+              "desc": "Traduzione istantanea multilingua",
+              "tags": [
+                "traduzione",
+                "lingue"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-produttivita",
+          "title": "Produttività & Note",
+          "color": "#34d399",
+          "links": [
+            {
+              "id": "l-no",
+              "mono": "NO",
+              "title": "Notion",
+              "url": "https://www.notion.so",
+              "desc": "Spazio di lavoro, note e database",
+              "tags": [
+                "note",
+                "wiki",
+                "progetti"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-td",
+              "mono": "TD",
+              "title": "Todoist",
+              "url": "https://app.todoist.com",
+              "desc": "Gestione attività e scadenze giornaliere",
+              "tags": [
+                "task",
+                "todo",
+                "liste"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-tr2",
+              "mono": "TL",
+              "title": "Trello",
+              "url": "https://trello.com",
+              "desc": "Bacheche Kanban per progetti e flussi",
+              "tags": [
+                "kanban",
+                "progetti"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-mi",
+              "mono": "MI",
+              "title": "Miro",
+              "url": "https://miro.com",
+              "desc": "Lavagna collaborativa e mappe mentali",
+              "tags": [
+                "lavagna",
+                "schemi"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-ex",
+              "mono": "EX",
+              "title": "Excalidraw",
+              "url": "https://excalidraw.com",
+              "desc": "Diagrammi rapidi a mano libera",
+              "tags": [
+                "disegno",
+                "diagrammi"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-kp",
+              "mono": "KP",
+              "title": "Google Keep",
+              "url": "https://keep.google.com",
+              "desc": "Appunti rapidi e liste della spesa",
+              "tags": [
+                "note",
+                "promemoria"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-wt",
+              "mono": "WT",
+              "title": "WeTransfer",
+              "url": "https://wetransfer.com",
+              "desc": "Invio rapido di file di grandi dimensioni",
+              "tags": [
+                "file",
+                "invio"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-il",
+              "mono": "IP",
+              "title": "iLovePDF",
+              "url": "https://www.ilovepdf.com/it",
+              "desc": "Unisci, comprimi e converti PDF",
+              "tags": [
+                "pdf",
+                "documenti"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-ai",
+          "title": "Intelligenza Artificiale",
+          "color": "#a78bfa",
+          "links": [
+            {
+              "id": "l-ge",
+              "mono": "GE",
+              "title": "Google Gemini",
+              "url": "https://gemini.google.com",
+              "desc": "Assistente AI Google per ricerca e scrittura",
+              "tags": [
+                "ai",
+                "google",
+                "chat"
+              ],
+              "pinned": true
+            },
+            {
+              "id": "l-cg",
+              "mono": "CG",
+              "title": "ChatGPT",
+              "url": "https://chatgpt.com",
+              "desc": "Modello conversazionale OpenAI",
+              "tags": [
+                "ai",
+                "openai"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-cl",
+              "mono": "CL",
+              "title": "Claude",
+              "url": "https://claude.ai",
+              "desc": "Assistente Anthropic per analisi e testi",
+              "tags": [
+                "ai",
+                "anthropic"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-px",
+              "mono": "PX",
+              "title": "Perplexity",
+              "url": "https://www.perplexity.ai",
+              "desc": "Motore di risposta con fonti verificate",
+              "tags": [
+                "ai",
+                "ricerca",
+                "fonti"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-nl",
+              "mono": "NL",
+              "title": "NotebookLM",
+              "url": "https://notebooklm.google.com",
+              "desc": "Sintesi e studio su documenti personali",
+              "tags": [
+                "ai",
+                "studio",
+                "documenti"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-hf",
+              "mono": "HF",
+              "title": "Hugging Face",
+              "url": "https://huggingface.co",
+              "desc": "Modelli open-source e dataset AI",
+              "tags": [
+                "ai",
+                "modelli"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-ms",
+              "mono": "MS",
+              "title": "Mistral Le Chat",
+              "url": "https://chat.mistral.ai",
+              "desc": "Assistente AI europeo veloce",
+              "tags": [
+                "ai",
+                "mistral"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-sviluppo",
+          "title": "Sviluppo & Cloud",
+          "color": "#f59e0b",
+          "links": [
+            {
+              "id": "l-gh",
+              "mono": "GH",
+              "title": "GitHub",
+              "url": "https://github.com",
+              "desc": "Repository Git, progetti e GitHub Pages",
+              "tags": [
+                "git",
+                "codice",
+                "hosting"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-cf",
+              "mono": "CF",
+              "title": "Cloudflare",
+              "url": "https://dash.cloudflare.com",
+              "desc": "DNS, domini, CDN e Cloudflare Pages",
+              "tags": [
+                "dns",
+                "hosting",
+                "rete"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-nt",
+              "mono": "NT",
+              "title": "Netlify",
+              "url": "https://app.netlify.com",
+              "desc": "Deploy istantaneo di siti statici",
+              "tags": [
+                "hosting",
+                "deploy"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-vc",
+              "mono": "VC",
+              "title": "Vercel",
+              "url": "https://vercel.com/dashboard",
+              "desc": "Piattaforma frontend e preview",
+              "tags": [
+                "hosting",
+                "web"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-md",
+              "mono": "MD",
+              "title": "MDN Web Docs",
+              "url": "https://developer.mozilla.org",
+              "desc": "Documentazione ufficiale HTML, CSS e JS",
+              "tags": [
+                "docs",
+                "web",
+                "javascript"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-ci",
+              "mono": "CI",
+              "title": "Can I Use",
+              "url": "https://caniuse.com",
+              "desc": "Compatibilità browser per API web",
+              "tags": [
+                "css",
+                "browser"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-rj",
+              "mono": "RJ",
+              "title": "Regex101",
+              "url": "https://regex101.com",
+              "desc": "Test e debug di espressioni regolari",
+              "tags": [
+                "regex",
+                "strumenti"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-jf",
+              "mono": "JF",
+              "title": "JSON Formatter",
+              "url": "https://jsonformatter.curiousconcept.com",
+              "desc": "Validazione e formattazione JSON",
+              "tags": [
+                "json",
+                "dati"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-notizie",
+          "title": "Notizie & Approfondimenti",
+          "color": "#f43f5e",
+          "links": [
+            {
+              "id": "l-an",
+              "mono": "AN",
+              "title": "ANSA",
+              "url": "https://www.ansa.it",
+              "desc": "Agenzia di stampa nazionale e internazionale",
+              "tags": [
+                "news",
+                "italia"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-po",
+              "mono": "PO",
+              "title": "Il Post",
+              "url": "https://www.ilpost.it",
+              "desc": "Quotidiano online, spiegazioni e podcast",
+              "tags": [
+                "news",
+                "approfondimenti"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-s2",
+              "mono": "S2",
+              "title": "Il Sole 24 Ore",
+              "url": "https://www.ilsole24ore.com",
+              "desc": "Economia, finanza e normativa",
+              "tags": [
+                "economia",
+                "finanza"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-hn",
+              "mono": "HN",
+              "title": "Hacker News",
+              "url": "https://news.ycombinator.com",
+              "desc": "Notizie su tecnologia, startup e software",
+              "tags": [
+                "tech",
+                "startup"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-av",
+              "mono": "AV",
+              "title": "The Verge",
+              "url": "https://www.theverge.com",
+              "desc": "Tecnologia, scienza e cultura digitale",
+              "tags": [
+                "tech",
+                "gadget"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-ar",
+              "mono": "AR",
+              "title": "Ars Technica",
+              "url": "https://arstechnica.com",
+              "desc": "Analisi approfondite su informatica e scienza",
+              "tags": [
+                "tech",
+                "scienza"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-wi",
+              "mono": "WI",
+              "title": "Wikipedia",
+              "url": "https://it.wikipedia.org",
+              "desc": "Enciclopedia libera multilingua",
+              "tags": [
+                "enciclopedia",
+                "ricerca"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-servizi",
+          "title": "Servizi & Utility",
+          "color": "#06b6d4",
+          "links": [
+            {
+              "id": "l-sp",
+              "mono": "SP",
+              "title": "Speedtest",
+              "url": "https://www.speedtest.net",
+              "desc": "Misurazione velocità connessione internet",
+              "tags": [
+                "rete",
+                "velocità"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-io",
+              "mono": "IO",
+              "title": "App IO / Servizi PA",
+              "url": "https://io.italia.it",
+              "desc": "Servizi pubblici digitali e notifiche",
+              "tags": [
+                "pa",
+                "spid"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-pi",
+              "mono": "PI",
+              "title": "Poste Italiane",
+              "url": "https://www.poste.it",
+              "desc": "Spedizioni, tracciamento e servizi postali",
+              "tags": [
+                "pacchi",
+                "posta"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-am",
+              "mono": "AM",
+              "title": "Amazon",
+              "url": "https://www.amazon.it",
+              "desc": "Acquisti online e tracciamento ordini",
+              "tags": [
+                "shopping",
+                "ordini"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-me",
+              "mono": "ME",
+              "title": "3B Meteo",
+              "url": "https://www.3bmeteo.com",
+              "desc": "Previsioni meteo dettagliate",
+              "tags": [
+                "meteo",
+                "tempo"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-tn",
+              "mono": "TN",
+              "title": "Trenitalia",
+              "url": "https://www.trenitalia.com",
+              "desc": "Orari, biglietti e stato treni in tempo reale",
+              "tags": [
+                "treni",
+                "viaggi"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-it",
+              "mono": "IT",
+              "title": "Italo Treno",
+              "url": "https://www.italotreno.it",
+              "desc": "Alta velocità e gestione prenotazioni",
+              "tags": [
+                "treni",
+                "viaggi"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-design",
+          "title": "Design & Media",
+          "color": "#ec4899",
+          "links": [
+            {
+              "id": "l-fg",
+              "mono": "FG",
+              "title": "Figma",
+              "url": "https://www.figma.com",
+              "desc": "Progettazione interfacce e prototipi",
+              "tags": [
+                "ui",
+                "ux",
+                "grafica"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-cv",
+              "mono": "CV",
+              "title": "Canva",
+              "url": "https://www.canva.com",
+              "desc": "Grafica rapida, presentazioni e social",
+              "tags": [
+                "grafica",
+                "presentazioni"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-un",
+              "mono": "UN",
+              "title": "Unsplash",
+              "url": "https://unsplash.com",
+              "desc": "Fotografie ad alta risoluzione gratuite",
+              "tags": [
+                "foto",
+                "immagini"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-hi",
+              "mono": "HI",
+              "title": "Heroicons",
+              "url": "https://heroicons.com",
+              "desc": "Icone SVG pulite per interfacce web",
+              "tags": [
+                "icone",
+                "svg"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-gf",
+              "mono": "GF",
+              "title": "Google Fonts",
+              "url": "https://fonts.google.com",
+              "desc": "Catalogo font web open-source",
+              "tags": [
+                "font",
+                "tipografia"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-yt",
+              "mono": "YT",
+              "title": "YouTube",
+              "url": "https://www.youtube.com",
+              "desc": "Video, tutorial e canali iscritti",
+              "tags": [
+                "video",
+                "tutorial"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-sf",
+              "mono": "SF",
+              "title": "Spotify Web",
+              "url": "https://open.spotify.com",
+              "desc": "Musica e podcast in streaming",
+              "tags": [
+                "musica",
+                "podcast"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-finanza",
+          "title": "Finanza & Strumenti",
+          "color": "#10b981",
+          "links": [
+            {
+              "id": "l-pp",
+              "mono": "PP",
+              "title": "PayPal",
+              "url": "https://www.paypal.com",
+              "desc": "Pagamenti digitali e gestione transazioni",
+              "tags": [
+                "pagamenti",
+                "conto"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-rv",
+              "mono": "RV",
+              "title": "Revolut",
+              "url": "https://app.revolut.com",
+              "desc": "Conto multivaluta e carte virtuali",
+              "tags": [
+                "banca",
+                "carte"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-yf",
+              "mono": "YF",
+              "title": "Yahoo Finanza",
+              "url": "https://it.finance.yahoo.com",
+              "desc": "Quotazioni, indici e portafogli",
+              "tags": [
+                "borsa",
+                "mercati"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-jg",
+              "mono": "JG",
+              "title": "JustETF",
+              "url": "https://www.justetf.com/it",
+              "desc": "Ricerca e confronto ETF europei",
+              "tags": [
+                "etf",
+                "investimenti"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "l-xe",
+              "mono": "XE",
+              "title": "XE Convertitore",
+              "url": "https://www.xe.com/it/currencyconverter/",
+              "desc": "Tassi di cambio valute in tempo reale",
+              "tags": [
+                "valute",
+                "cambio"
+              ],
+              "pinned": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ws-lavoro",
+      "name": "Lavoro",
+      "color": "#34d399",
+      "categories": [
+        {
+          "id": "cat-work-comunicazione",
+          "title": "Comunicazione & Riunioni",
+          "color": "#38bdf8",
+          "links": [
+            {
+              "id": "wl-gm",
+              "mono": "GM",
+              "title": "Posta Aziendale",
+              "url": "https://mail.google.com",
+              "desc": "Casella email di lavoro",
+              "tags": [
+                "email",
+                "posta"
+              ],
+              "pinned": true
+            },
+            {
+              "id": "wl-mt",
+              "mono": "MT",
+              "title": "Google Meet",
+              "url": "https://meet.google.com",
+              "desc": "Videoconferenze e call di team",
+              "tags": [
+                "call",
+                "riunioni"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-zm",
+              "mono": "ZM",
+              "title": "Zoom",
+              "url": "https://app.zoom.us",
+              "desc": "Riunioni con clienti e webinar",
+              "tags": [
+                "call",
+                "video"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-sl",
+              "mono": "SL",
+              "title": "Slack",
+              "url": "https://app.slack.com",
+              "desc": "Canali operativi e messaggistica team",
+              "tags": [
+                "chat",
+                "team"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-tm",
+              "mono": "TM",
+              "title": "Microsoft Teams",
+              "url": "https://teams.microsoft.com",
+              "desc": "Collaborazione e riunioni aziendali",
+              "tags": [
+                "chat",
+                "microsoft"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-work-progetti",
+          "title": "Progetti & Documenti",
+          "color": "#34d399",
+          "links": [
+            {
+              "id": "wl-no",
+              "mono": "NO",
+              "title": "Notion Workspace",
+              "url": "https://www.notion.so",
+              "desc": "Documentazione interna e procedure",
+              "tags": [
+                "wiki",
+                "docs"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-jr",
+              "mono": "JR",
+              "title": "Jira",
+              "url": "https://id.atlassian.com",
+              "desc": "Tracciamento attività e sprint",
+              "tags": [
+                "task",
+                "agile"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-gd",
+              "mono": "GD",
+              "title": "Drive Condiviso",
+              "url": "https://drive.google.com",
+              "desc": "Cartelle di progetto e fogli condivisi",
+              "tags": [
+                "cloud",
+                "file"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-gh",
+              "mono": "GH",
+              "title": "GitHub Organizzazione",
+              "url": "https://github.com",
+              "desc": "Codice sorgente e pull request",
+              "tags": [
+                "git",
+                "repository"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-work-ai",
+          "title": "AI & Ricerca Operativa",
+          "color": "#a78bfa",
+          "links": [
+            {
+              "id": "wl-ge",
+              "mono": "GE",
+              "title": "Gemini",
+              "url": "https://gemini.google.com",
+              "desc": "Analisi documenti, bozze e sintesi",
+              "tags": [
+                "ai",
+                "ricerca"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-cl",
+              "mono": "CL",
+              "title": "Claude",
+              "url": "https://claude.ai",
+              "desc": "Revisione testi e programmazione",
+              "tags": [
+                "ai",
+                "codice"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-px",
+              "mono": "PX",
+              "title": "Perplexity",
+              "url": "https://www.perplexity.ai",
+              "desc": "Ricerche rapide con fonti citate",
+              "tags": [
+                "ai",
+                "fonti"
+              ],
+              "pinned": false
+            }
+          ]
+        },
+        {
+          "id": "cat-work-amministrazione",
+          "title": "Amministrazione & Fisco",
+          "color": "#f59e0b",
+          "links": [
+            {
+              "id": "wl-ae",
+              "mono": "AE",
+              "title": "Agenzia delle Entrate",
+              "url": "https://www.agenziaentrate.gov.it",
+              "desc": "Cassetto fiscale e fatturazione",
+              "tags": [
+                "fisco",
+                "fatture"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-in",
+              "mono": "IN",
+              "title": "INPS",
+              "url": "https://www.inps.it",
+              "desc": "Posizione previdenziale e servizi",
+              "tags": [
+                "previdenza",
+                "pa"
+              ],
+              "pinned": false
+            },
+            {
+              "id": "wl-li",
+              "mono": "LI",
+              "title": "LinkedIn",
+              "url": "https://www.linkedin.com",
+              "desc": "Rete professionale e contatti",
+              "tags": [
+                "rete",
+                "lavoro"
+              ],
+              "pinned": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
