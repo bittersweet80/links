@@ -48,3 +48,4 @@ Registro cronologico completo delle release, dell'evoluzione progettuale e di tu
 
 ## [v13.1] — 03/12/2026, 03:23 · Update Minore
 - Ripristino catalogo completo (12 categorie · 120 link) (2 spazi · 156 link)
+- Ripristino catalogo completo (12 categorie · 120 link) (2 spazi · 156 link) _(03/12/2026, 03:23)_
