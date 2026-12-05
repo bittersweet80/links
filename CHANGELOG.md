@@ -52,3 +52,5 @@ Registro cronologico completo delle release, dell'evoluzione progettuale e di tu
 
 ## [v15.0] — 04/12/2026, 15:06 · Release Maggiore
 - Upload nuova versione (index.html) · Conservati 2 spazi e 156 link
+
+- **[v1.0]** — 05/12/2026, 15:53:01 · Attivazione protezione e sincronizzazione (2 spazi, 156 link totali)
