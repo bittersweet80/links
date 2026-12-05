@@ -524,7 +524,7 @@
       </div>
 
       <p style="color: var(--text-secondary);" class="text-xs leading-relaxed">
-        Inserisci la password di accesso per visualizzare i collegamenti salvati.
+        Inserisci la password di accesso (oppure il tuo Codice di Ripristino) per visualizzare i collegamenti salvati.
       </p>
 
       <form id="form-view-unlock" class="flex flex-col gap-3">
@@ -1266,7 +1266,7 @@
     /* __START_CONFIG__ */
     const DEFAULT_THEME = "scuro-notte";
     const PREVIEW_LAUNCHER_ON_LOAD = false;
-    const CATALOG_REVISION = 2000000000000001;
+    const CATALOG_REVISION = 2000000000000002;
     const APP_VERSION_MAJOR = 1;
     const APP_VERSION_MINOR = 0;
     const DEFAULT_LAYOUT_CONFIG = {
@@ -1669,17 +1669,19 @@
         return `RL-${raw.slice(0, 4)}-${raw.slice(4, 8)}-${raw.slice(8, 12)}`;
       }
 
-      async function encryptVaultPayload(payloadObj, password) {
-        const recoveryCode = generateRecoveryCode();
-        const primaryBlock = await encryptSingleBlock(payloadObj, password);
-        const recoveryBlock = await encryptSingleBlock(payloadObj, recoveryCode);
+      async function encryptVaultPayload(payloadObj, password, explicitRecoveryCode = "") {
+        const recoveryCode = explicitRecoveryCode || generateRecoveryCode();
+        const payloadWithCode = { ...payloadObj, activeRecoveryCode: recoveryCode };
+        const primaryBlock = await encryptSingleBlock(payloadWithCode, password);
+        const recoveryBlock = await encryptSingleBlock(payloadWithCode, recoveryCode);
         return {
           vaultString: JSON.stringify({
             v: 2,
             primary: primaryBlock,
             recovery: recoveryBlock
           }),
-          recoveryCode
+          recoveryCode,
+          payloadWithCode
         };
       }
 
@@ -1697,7 +1699,7 @@
         throw new Error("Formato cassaforte non riconosciuto.");
       }
 
-      async function buildEncryptedPublicViewBlob(viewPassword, editPassword = "") {
+      async function buildEncryptedPublicViewBlob(viewPassword, editPassword = "", recoveryCode = "") {
         const viewPayload = {
           activeWorkspaceId,
           workspaces
@@ -1707,10 +1709,14 @@
           editPassword && editPassword !== viewPassword
             ? await encryptSingleBlock(viewPayload, editPassword)
             : null;
+        const recoveryBlock = recoveryCode
+          ? await encryptSingleBlock(viewPayload, recoveryCode)
+          : null;
         return JSON.stringify({
-          v: 1,
+          v: 2,
           viewer: viewerBlock,
-          admin: adminBlock
+          admin: adminBlock,
+          recovery: recoveryBlock
         });
       }
 
@@ -1721,7 +1727,14 @@
           return await decryptSingleBlock(parsed.viewer, password);
         } catch (err) {
           if (parsed.admin) {
-            return await decryptSingleBlock(parsed.admin, password);
+            try {
+              return await decryptSingleBlock(parsed.admin, password);
+            } catch (e2) {
+              // Prova eventuale recoveryCode
+            }
+          }
+          if (parsed.recovery) {
+            return await decryptSingleBlock(parsed.recovery, password.trim().toUpperCase());
           }
           throw err;
         }
@@ -4071,7 +4084,6 @@
           const dWs = workspaces.find((w) => w.id === dstWsSel.value);
           const sCat = sWs?.categories.find((c) => c.id === srcCatSel.value);
           const scope = getSelectedScope();
-          const modeLabel = modeSel.value === "move" ? "Spostamento" : "Copia";
 
           dstCatWrap.classList.toggle("hidden", scope !== "links");
           linksWrap.classList.toggle("hidden", scope !== "links");
@@ -6140,17 +6152,15 @@
               viewCustomPassword: viewPasswordSameAsEdit ? "" : viewCustomPassword
             };
 
-            const { vaultString, recoveryCode } = await encryptVaultPayload(syncConfig, p1);
-            syncConfig.activeRecoveryCode = recoveryCode;
-            const { vaultString: finalVaultString } = await encryptVaultPayload(syncConfig, p1);
+            const { vaultString, recoveryCode, payloadWithCode } = await encryptVaultPayload(syncConfig, p1);
 
-            encryptedVault = finalVaultString;
-            unlockedSyncConfig = syncConfig;
+            encryptedVault = vaultString;
+            unlockedSyncConfig = payloadWithCode;
             isVaultLocked = false;
 
             if (viewProtectionEnabled) {
               const effectiveViewPass = viewPasswordSameAsEdit ? p1 : viewCustomPassword;
-              encryptedPublicView = await buildEncryptedPublicViewBlob(effectiveViewPass, p1);
+              encryptedPublicView = await buildEncryptedPublicViewBlob(effectiveViewPass, p1, recoveryCode);
               isViewProtected = true;
               isViewUnlocked = true;
               try {
@@ -6193,7 +6203,7 @@
 
             if (githubEnabled) {
               submitBtn.textContent = "Pubblicazione su GitHub...";
-              const pushRes = await pushCatalogToGitHub(syncConfig, {
+              const pushRes = await pushCatalogToGitHub(payloadWithCode, {
                 commitReason: "Attivazione protezione e sincronizzazione"
               });
               if (pushRes.ok) {
@@ -6201,7 +6211,7 @@
               }
             }
 
-            showRecoveryCodeCreatedModal(recoveryCode, emailStatusText, syncConfig);
+            showRecoveryCodeCreatedModal(recoveryCode, emailStatusText, payloadWithCode);
           } catch (err) {
             errEl.textContent = err.message || "Errore durante la configurazione.";
             errEl.classList.remove("hidden");
@@ -6358,13 +6368,21 @@
 
           try {
             const recoveredConfig = await decryptVaultPayload(encryptedVault, code, true);
-            const { recoveryCode } = await encryptVaultPayload(recoveredConfig, p1);
-            recoveredConfig.activeRecoveryCode = recoveryCode;
-            const { vaultString: finalVault } = await encryptVaultPayload(recoveredConfig, p1);
+            const { vaultString, recoveryCode, payloadWithCode } = await encryptVaultPayload(recoveredConfig, p1);
 
-            encryptedVault = finalVault;
-            unlockedSyncConfig = recoveredConfig;
+            encryptedVault = vaultString;
+            unlockedSyncConfig = payloadWithCode;
             isVaultLocked = false;
+
+            if (isViewProtected && payloadWithCode.viewProtectionEnabled) {
+              const effectiveViewPass = payloadWithCode.viewPasswordSameAsEdit !== false ? p1 : (payloadWithCode.viewCustomPassword || p1);
+              encryptedPublicView = await buildEncryptedPublicViewBlob(effectiveViewPass, p1, recoveryCode);
+              try {
+                localStorage.setItem(STORAGE_KEY_VIEW_ENC, encryptedPublicView);
+              } catch (err) {
+                // Ignora
+              }
+            }
 
             try {
               localStorage.setItem(STORAGE_KEY_VAULT, encryptedVault);
@@ -6374,8 +6392,8 @@
             persistUnlockedSession(p1, true);
             updateAuthUiState();
 
-            if (recoveredConfig.githubEnabled) {
-              await pushCatalogToGitHub(recoveredConfig, {
+            if (payloadWithCode.githubEnabled) {
+              await pushCatalogToGitHub(payloadWithCode, {
                 commitReason: "Ripristino password tramite Codice di Ripristino"
               });
             }
@@ -6383,7 +6401,7 @@
             showRecoveryCodeCreatedModal(
               recoveryCode,
               "Password reimpostata con successo! Ecco il tuo nuovo Codice di Ripristino.",
-              recoveredConfig
+              payloadWithCode
             );
           } catch (err) {
             errEl.textContent = "Codice di Ripristino non valido.";
@@ -6742,7 +6760,13 @@
               isVaultLocked = false;
               persistUnlockedSession(pass, remember);
             } catch (adminErr) {
-              // Password di sola lettura: visualizzazione sbloccata, modifica protetta
+              try {
+                const recoveredCfg = await decryptVaultPayload(encryptedVault, pass.trim().toUpperCase(), true);
+                unlockedSyncConfig = recoveredCfg;
+                isVaultLocked = false;
+              } catch (recErr) {
+                // Password di sola lettura: visualizzazione sbloccata, modifica protetta
+              }
             }
           }
 
