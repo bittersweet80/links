@@ -54,3 +54,5 @@ Registro cronologico completo delle release, dell'evoluzione progettuale e di tu
 - Upload nuova versione (index.html) · Conservati 2 spazi e 156 link
 
 - **[v1.0]** — 05/12/2026, 15:53:01 · Attivazione protezione e sincronizzazione (2 spazi, 156 link totali)
+
+- **[v1.2]** — 07/12/2026, 14:37:05 · Cambio tema (nero-oled) (2 spazi, 156 link totali)
