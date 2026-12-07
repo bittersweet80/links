@@ -1,6 +1,6 @@
 # Raccolta Link
 
-> **Versione corrente:** `v1.0` · **Ultimo aggiornamento:** 05/12/2026, 15:53:01
+> **Versione corrente:** `v1.2` · **Ultimo aggiornamento:** 07/12/2026, 14:37:05
 > **Contenuto attivo:** 2 spazi · 18 categorie · 156 collegamenti
 
 **Raccolta Link** è una dashboard web personale veloce, leggera e autonoma (singolo file `index.html`) per organizzare e avviare istantaneamente i propri collegamenti su desktop e smartphone.
